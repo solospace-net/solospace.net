@@ -1,10 +1,6 @@
 # 🚀 SoloSpace.net — Work Solo, Never Alone
 
 <p align="center">
-  <img src="https://cdn.solospace.net/solospace-og.jpg" alt="SoloSpace" width="100%" />
-</p>
-
-<p align="center">
   <strong>A 2.5D Pixel-Art Virtual Co-Working Space for Solopreneurs, Startup Founders, Solo Founders, Entrepreneurs, Indie Hackers, Freelancers, and Remote Teams.</strong>
 </p>
 
