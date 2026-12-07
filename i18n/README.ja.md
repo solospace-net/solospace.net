@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://solospace.net">
+  <a href="https://solospace.net/ja">
     <img src="https://cdn.solospace.net/solospace-v2/solospace-v1.3_solospace-v3.png" alt="SoloSpace ロゴ" width="108">
   </a>
 </p>
 
-<h1 align="center">SoloSpace — 一人で集中、でも孤独じゃない</h1>
+<h1 align="center">SoloSpace — ひとりで働く、でも孤独じゃない</h1>
 
 <p align="center">
-  <strong>世界中の本気の開発者・クリエイターの隣で作業しよう。カメラは一日中オフのままで。</strong><br>
-  ソロプレナー、1人会社（One-Person Company）、インディーハッカー、ソロファウンダー、フリーランス、リモートチームのための超軽量 3D＆2D バーチャルコワーキングスペース＆インディープロダクトディレクトリ。
+  <strong>世界中のビルダーと並んで作業しよう。カメラは一日中オフのままで。</strong><br>
+  ソロプレナー、ひとり会社（OPC）、個人開発者、リモートエンジニア、ライター、少人数マルチメーカーチームのための、軽量 Unified Three.js（3D PBR ＆ 2D 正投影アイソメトリック）仮想コワーキングスペース＆ビルダーエコシステム。
 </p>
 
 <p align="center">
@@ -22,255 +22,298 @@
 </p>
 
 <p align="center">
-  <a href="https://solospace.net"><img src="https://img.shields.io/badge/Live_Workspace-solospace.net-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ライブワークスペース"></a>
-  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><img src="https://img.shields.io/badge/Watch_Video_Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTubeでSoloSpaceのデモ動画を見る"></a>
-  <a href="https://solospace.net/landing"><img src="https://img.shields.io/badge/Engine-3D_%7C_2D_WebGL-0EA5E9?style=for-the-badge" alt="デュアル3D・2D WebGLエンジン"></a>
-  <a href="https://solospace.net/ja/privacy-policy"><img src="https://img.shields.io/badge/Camera_%26_Mic-0%25_Required-10B981?style=for-the-badge" alt="カメラ・マイク権限一切不要"></a>
-  <a href="https://solospace.net/pricing.md"><img src="https://img.shields.io/badge/Solo_Plan-%240_Free_Forever-F59E0B?style=for-the-badge" alt="個人はずっと無料"></a>
-  <a href="https://x.com/SoloSpaceNET"><img src="https://img.shields.io/badge/Follow-%40SoloSpaceNET-111827?style=for-the-badge&logo=x&logoColor=white" alt="XでSoloSpaceNETをフォロー"></a>
+  <a href="https://solospace.net/ja"><img src="https://img.shields.io/badge/Live_Workspace-solospace.net-D99B52?style=for-the-badge&logo=googlechrome&logoColor=121110" alt="ライブワークスペース"></a>
+  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><img src="https://img.shields.io/badge/Watch_Video_Demo-YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTubeでSoloSpaceデモ動画を見る"></a>
+  <a href="https://solospace.net/landing"><img src="https://img.shields.io/badge/Engine-Unified_Three.js_%7C_3D_%26_2D_Iso-1A1816?style=for-the-badge&logo=threedotjs&logoColor=F2EDE6" alt="Unified Three.js 3D & 2D アイソメトリックエンジン"></a>
+  <a href="https://solospace.net/ja/privacy-policy"><img src="https://img.shields.io/badge/Camera_%26_Mic-0%25_Required-6EA88A?style=for-the-badge" alt="カメラ・マイク不要"></a>
+  <a href="https://solospace.net/pricing.md"><img src="https://img.shields.io/badge/Solo_Plan-%240_Free_Forever-3B3632?style=for-the-badge" alt="個人利用は永久無料"></a>
+  <a href="https://bsky.app/profile/solospace.bsky.social"><img src="https://img.shields.io/badge/Bluesky-%40solospace.bsky.social-0085FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="BlueskyでSoloSpaceをフォロー"></a>
 </p>
 
 <p align="center">
-  <a href="https://solospace.net"><strong>ゲストとしてすぐ入室</strong></a> ·
-  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>▶ デモ動画を見る</strong></a> ·
-  <a href="https://solospace.net/?register=1">自分専用デスクを予約</a> ·
+  <a href="https://solospace.net/ja"><strong>ゲストとして入室</strong></a> ·
+  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>デモ動画を見る</strong></a> ·
+  <a href="https://solospace.net/?register=1">常設デスクを予約</a> ·
   <a href="https://solospace.net/spaces">集中ルーム一覧</a> ·
   <a href="https://solospace.net/products">Product Showcase</a> ·
-  <a href="https://solospace.net/blog">Deep-Work ブログ</a> ·
+  <a href="https://solospace.net/skills">AI Skills</a> ·
+  <a href="https://solospace.net/alternatives">他サービス比較</a> ·
+  <a href="https://solospace.net/blog">ブログ</a> ·
   <a href="https://solospace.net/ja/user-guide">ユーザーガイド</a>
 </p>
 
 <p align="center">
-  <a href="https://solospace.net">
-    <img src="https://cdn.solospace.net/solospace-v2/solospace-snapshot-20261105-115218.png" alt="SoloSpace 3D＆2Dバーチャルコワーキングスペース — Work Zoneと鳥居ガーデンゲート" width="100%">
+  <a href="https://solospace.net/ja">
+    <img src="https://cdn.solospace.net/assets/2026/solospace.net_day.png" alt="SoloSpace v2.2.0 3D 仮想コワーキングスペース — 48席の Work Zone、Warm Night Studio HUD、Desk Product Showcase" width="100%">
   </a>
   <br>
   <sub>
-    <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>🎬 YouTubeでSoloSpace公式 3D＆2D ビデオツアーを見る →</strong></a>
+    <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>YouTubeで SoloSpace 公式ビデオツアーを見る &rarr;</strong></a>
   </sub>
 </p>
 
 ---
 
-## SoloSpace（ソロスペース）とは？
+## SoloSpace とは？
 
-**SoloSpace**（[solospace.net](https://solospace.net)）は、ソロプレナー、インディーハッカー、フリーランス、リモートワーカーがビデオ通話の疲労を感じることなく、世界中の仲間と並んで深い集中を維持できるブラウザ完結型の 3D＆2D バーチャルコワーキングスペースです。インストール不要、カメラ・マイク権限ゼロ、**7言語のUI**に対応し、個人利用は永久無料（`$0`）でワンクリック入室できます。
+**SoloSpace**（`v2.2.0`、[solospace.net](https://solospace.net/ja)）は、単一の **Unified Three.js Engine**（`3D PBR Perspective` と `2D Orthographic Isometric Vector-Toon`）で動作するブラウザ完結型の仮想コワーキングスペース＆ビルダーエコシステムです。ソロプレナー、ひとり会社（OPC）、個人開発者、リモートエンジニア、ライター、ADHD やビデオ会議疲れを抱えるビルダーに向けて、世界中の仲間と静かに並んで作業できる環境を提供します。カメラやマイクの権限は一切不要で、バックグラウンドタブでは自動的に `0% CPU` スリープに移行し、**7つのインターフェース言語**と永久無料の `$0` 個人プランを備えています。
 
-自宅で一人きりになり壁に向かって何時間も作業していると生活リズムや推進力が鈍りがちですが、カメラ必須の通話や通知の絶えないチャットは集中力を細切れにし、ノートPCのバッテリーを消耗させます。SoloSpace は「静かな図書館の閲覧室」に「心地よい **Coffee Lounge**」「鯉と蓮が浮かぶ **Zen Garden**」「個人開発者の展示ホール（**Product Showcase**）」をつないだ空間として設計されています。仲間の隣にデスクを構えて静寂の中で作業に没頭し、休憩には庭園を歩き、完成したプロダクトを公開プロフィールから発信できます。
+自宅でひとり黙々と作業していると日々のリズムが崩れやすく、一方でカメラオンの会議やチャット通知は集中を分断しノートPCのファンをうならせます。SoloSpace は静かな建築スタジオの閲覧室のような空気感を軸に、テキスト専用の **Coffee Lounge**、鯉の池と鳥居ゲートを備えた屋外の **Zen Garden**、クリック可能な **Multi-Maker Desk Product Showcase**（`/products`）、そして **AI Agent Skills Hub**（`/skills`）をひとつの空間に統合しました。登録不要の1秒ゲストモードで入室すると **Sola Concierge** と愛猫がお迎えし、**4つの常設 3D 建築スタイル**に並ぶ **48席のデスク**から好きな席を選んで `55/5` ポモドーロに取り組み、公開 Proof-of-Work プロフィール（`/u/@username`）で成果を発信できます。
 
-### 科学研究に基づく空間設計
+### 研究に基づく空間設計
 
-- **ビデオ通話の非言語的疲労をゼロに**：スタンフォード大学 Virtual Human Interaction Lab の査読付き研究（Jeremy Bailenson 教授、*Technology, Mind, and Behavior*、2021年）は、ビデオ通話による消耗の4要因として「不自然な至近距離の視線」「自分の顔が映り続ける鏡像不安（ミラー・アングザエティ）」「画角に縛られる身体の拘束」「絶え間ない視覚情報の処理」を挙げています。SoloSpace はカメラ・マイク権限を一切求めず、3Dちびキャラおよび2Dドット絵アバターのみで存在感を表現することで、これら4つの負荷をすべて取り除きます。
-- **深い集中への復帰時間を守る**：カリフォルニア大学アーバイン校（Gloria Mark 教授ら）の職場実証研究によると、知識労働者が一度の中断から元の深い集中状態に戻るには平均 **23分15秒** かかります。SoloSpace は全体チャットを遮断した **Work Zone**、ごく近隣に限定した吹き出し範囲、集中モード中の無音バッジ通知によってフロー状態を守り抜きます。
+- **ビデオ通話による非言語的負荷をゼロに**：スタンフォード大学 Virtual Human Interaction Lab の査読付き研究（Jeremy Bailenson 教授、*Technology, Mind, and Behavior*、2021年）は、ビデオ通話疲労の4大要因として「至近距離での継続的な視線」「自分自身の映像を見続けるミラー不安」「画角内に縛られる身体的制約」「映像の非言語サイン解読による認知負荷」を挙げています。SoloSpace はカメラ・マイクを一切要求せず、3D Chibi および 2D Isometric Toon アバターのみで存在感を表現することで、これら4つをすべて排除します。
+- **ディープワークの回復コストを守る**：カリフォルニア大学アーバイン校の職場注意研究（Gloria Mark 教授ら）によると、知識労働者が一度中断された後に深い集中へ戻るまでには平均 **23分15秒** かかります。SoloSpace は48席の静かな Work Zone（頭上バブルを `400px` 圏内に制限）と Focus Mode 中のサイレント DM バッジによって集中ブロックを守ります。
 
-> *"Work Solo, Never Alone — 一人で集中、でも孤独じゃない。"*
+> *「Work Solo, Never Alone.」*
 
 ---
 
 ## 公式ビデオツアー
 
-ライブ空間へのワンクリック入室、**Work Zone** での着席、3D／2D表示の即時切り替え、そして **Torii Garden Gates** をくぐる部屋移動の様子を動画でご覧いただけます：
+ワンクリックでスタジオに入り、**Work Zone** の静かなデスクに座り、3D と 2D を切り替え、**鳥居ゲート**から隣のルームへ歩いて移動する流れをご覧ください：
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8">
-    <img src="https://cdn.solospace.net/solospace-v2/solospace-snapshot-20261106-114739.png" alt="YouTubeでSoloSpace公式ビデオツアーを見る" width="100%">
+    <img src="https://cdn.solospace.net/assets/2026/solospace-working-day.png" alt="YouTubeでSoloSpace公式ビデオツアーを見る" width="100%">
   </a>
   <br>
-  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>▶ YouTubeで「SoloSpace — Work Solo, Never Alone」を視聴する</strong></a>
+  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>YouTube で「SoloSpace — Work Solo, Never Alone」を見る</strong></a>
 </p>
 
 ---
 
-## ワンクリック切り替え対応 3D＆2D デュアルエンジン
+## Unified Three.js Engine（3D PBR Perspective & 2D Orthographic Isometric）
 
-上部ツールバーの `3D | 2D` スイッチから、奥行きある **3Dちびキャラ空間**（Three.js WebGL）と超軽量なクラシック **2Dピクセルオフィス**（Phaser 4 WebGL）をいつでも切り替えられます。ページの再読み込みなしで、現在の座標・座席キープ・ルーム状態・チャット履歴がそのまま引き継がれます。
+SoloSpace `v2.2.0` は単一の軽量 **Unified Three.js Engine** 上で動作し、上部バーの `3D | 2D` スイッチから **`0ms`** で2つの描画モードを切り替えられます。キャンバスの再構築もページリロードも発生せず、座標・デスク予約・入室状態・チャット履歴がそのまま維持されます：
+
+- **3D PBR Perspective モード**：4つの常設スタジオ建築による奥行き表現、柔らかな影、温かなデスクランプ、プロシージャルな Chibi アバター、光るモニター、調整された `Dawn / Day / Dusk / Night` ライティング。
+- **2D Orthographic Isometric モード**：`#1B1626` の鮮明なインク輪郭線を備えた3段階 **Vector-Toon** セルシェーディング、視界を遮る屋根や壁を自動非表示にする **Isometric Cutaway**、さらにシャドウマップ無効化によってノートPCやモバイルでの GPU・バッテリー消費を抑えます。
+- **自動 `0% CPU` バックグラウンドタブスリープ**：VS Code・Docker・Figma へタブを切り替えた瞬間（またはアプリ内モーダルを開いた際）、WebGL レンダリングループは自動的に `0% CPU/GPU` へ移行し、WebSocket が席の予約状態だけを同期し続けます。
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://solospace.net">
-        <img src="https://cdn.solospace.net/solospace-v2/solospace-snapshot-20261105-115246.png" alt="SoloSpace 3D空間ビュー">
+      <a href="https://solospace.net/ja">
+        <img src="https://cdn.solospace.net/assets/2026/solospace-working-night.png" alt="温かなデスクランプが灯る SoloSpace 3D ナイトモード Work Zone">
       </a>
       <br>
-      <sub><strong>3D空間ビュー</strong> — 明るい昼光デフォルト、ちびアバター、光るモニター、鳥居ゲート</sub>
+      <sub><strong>ナイトモードスタジオ</strong> — 琥珀色のデスクランプと光るコードモニターによる穏やかな深夜集中環境</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://solospace.net">
-        <img src="https://cdn.solospace.net/Solospace.net-Screenshot.png" alt="SoloSpace 2Dピクセルビュー">
+      <a href="https://solospace.net/ja">
+        <img src="https://cdn.solospace.net/assets/2026/solospace.net_night.png" alt="3Dと2Dアイソメトリック切替を備えた SoloSpace Warm Night Studio HUD">
       </a>
       <br>
-      <sub><strong>2Dピクセルビュー</strong> — ノートPCやモバイルの省電力動作に特化した超軽量トップダウン表示</sub>
+      <sub><strong>Warm Night Studio HUD</strong> — ブラーなしのソリッドUI、<code>3D | 2D</code> 0ms 切替、ポモドーロタイマー、クリック可能な Desk Product Showcase</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 主要機能と日々のメリット
+## 4つの常設 3D 建築スタイル & シーズナルイベントエンジン
 
-| 機能 | 仕組み | 毎日の作業にもたらす価値 |
-| :--- | :--- | :--- |
-| **カメラ・マイク100%不要の同席感** | タイピングやコーヒーを飲む動きを備えた3Dちび＆2Dピクセルアバターで表現。カメラ・マイク・画面共有の権限要求は `0`。 | 部屋着のまま視線を気にせずリラックスしながら、周囲で黙々と手を動かす仲間の熱量を感じられます。 |
-| **静寂の Work Zone ＆ 無音DMシールド** | **Work Zone** では全体チャットをミュートし、近隣の吹き出しも半径 `400px` 以内に制限。集中モード中のDMは静かなバッジのみで通知します。 | 数時間にわたるコーディング、執筆、デザイン作業でも画面が騒がしくならず没頭できます。 |
-| **Coffee Lounge ＆ Zen Garden 空間チャット** | **Coffee Lounge** や **Zen Garden** の石畳で他のアバターに近づくと、マンガ風のテキスト吹き出しが表示されます（最大 `6` 件、 `3秒` で自動フェード）。 | 音声通話を強いられることなく、自分のペースで自然な小休憩の会話を楽しめます。 |
-| **90分デスクキープ ＆ 4時間 Away Ghost** | 席を立つとデスク上にノートPCと `90分間`（`5,400秒`）のカウントダウンが残り、突然の回線切断時は半透明の **Away Ghost** が最大 `4時間`（`14,400秒`）席を保護します。 | コーヒー休憩や昼食、カフェの不安定なWi-Fiでもお気に入りの席を奪われません。 |
-| **55/5分ポモドーロ ＆ 同期タスクボード** | 毎時 `:00`・`:15`・`:30`・`:45` 開始の `55分` 集中／`5分` 休憩タイマーと、最大 `10枚` のクラウド同期カラー付箋を内蔵。 | 余計なタスク管理アプリを開かずに、ワークスペース内で1日の目標を整理できます。 |
-| **昼光デフォルト照明 ＆ 発光する夜の庭園** | 3D空間は常に爽やかな昼光（**Day**）で始まり、ワンクリックで `Day -> Dusk -> Night -> Dawn` へ切り替え可能。夜はシアンとラベンダーの花が淡く発光します。 | 深夜開発や時差のある時間帯でも明るい気分で作業を始められ、好みに合わせて落ち着いた夜景にも変更できます。 |
-| **A\* クリック移動 ＆ 4方向の鳥居ゲート** | 椅子やドアをクリックするだけで障害物を自動回避して移動し、東西南北の **Torii Garden Gates** を通ってリロードなしで隣接する24時間ルームへ移動できます。 | PCでもスマートフォンでも直感的に移動でき、世界中のアクティブルームを自在に行き来できます。 |
-| **デフォルト匿名表示 ＆ デジタル名刺** | 初期状態では本名と自己紹介が `"Solopreneur"` としてマスクされ、公開を選んだときだけ `255文字` の **Digital Business Card** が表示されます。 | 内向的な方でも安心して同席でき、交流したいタイミングを自分で選べます。 |
-| **日次集中統計 ＆ ウォーターマーク撮影** | 毎日のアクティブ滞在時間と離席時間を記録し、`P` キーひとつで `⚡ SOLOSPACE` ロゴ入りの高解像度スナップショットを撮影できます。 | `7`・`14`・`30` 日間の継続を可視化し、Build in Public の進捗を素早く共有できます。 |
+すべての公開ルームは共通の4ゾーン・48デスク設計を採用し、**4つの常設 3D 建築スタイル**のいずれかで構成されています。ロビーの **Sola Concierge**、`Select Room` モーダル、`/spaces`、または東西南北の **鳥居ゲート** からいつでもルームを移動できます：
 
-### 空間ゾーンと時間帯ライティング
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://cdn.solospace.net/solospace-v2/solospace-snapshot-20261106-135749.png" alt="SoloSpace 昼光モードのWork Zone">
-      <br>
-      <sub><strong>昼光デフォルトの Work Zone</strong> — 集中作業を気持ちよく始められる明るい昼の照明</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://cdn.solospace.net/solospace-v2/solospace-snapshot-20261106-135827.png" alt="SoloSpace ナイトモードと発光する花々">
-      <br>
-      <sub><strong>ナイトモード＆発光ガーデン</strong> — 温かなデスクランプと夜に光る庭園の花々</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://cdn.solospace.net/solospace-v2/solospace-snapshot-20261106-140116.png" alt="Zen Gardenの石畳と鯉の蓮池">
-      <br>
-      <sub><strong>Zen Garden ＆ 鯉の蓮池</strong> — 屋外の石畳を歩きながら楽しめる近接テキストチャット</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://cdn.solospace.net/solospace-v2/solospace-snapshot-20261106-114725.png" alt="4方向の鳥居ガーデンゲート">
-      <br>
-      <sub><strong>Torii Garden Gates</strong> — 東西南北の鳥居をくぐって隣のルームへそのまま移動</sub>
-    </td>
-  </tr>
-</table>
-
-### 内蔵の集中・習慣化ツール
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://cdn.solospace.net/sticky-notes.png" alt="SoloSpace クラウド同期タスクボード">
-      <br>
-      <sub><strong>タスクボード（Task Board）</strong> — テキストとチェックリストをセッション間で自動同期</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://cdn.solospace.net/activity-history.png" alt="SoloSpace アクティビティ履歴">
-      <br>
-      <sub><strong>アクティビティ履歴</strong> — 1日のアクティブ作業時間と離席時間を継続記録</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## Builder Profile ＆ オープンソース Product Showcase
-
-SoloSpace は、毎日の地道な作業時間を、あなたが開発したソフトウェアやオープンソースツールの自然な認知拡大へとつなげます。
+| 建築スタイル | スタジオの特徴 |
+| :--- | :--- |
+| **Zen Pavilion** (`zen`) | 高窓の天窓、杉格子、柔らかな紙提灯を備えた二層構造の日本木造パビリオン。 |
+| **Glass Atrium** (`atrium`) | 自然光が差し込む鉄骨・ガラスの吹き抜け空間とすっきりした建築リニア LED。 |
+| **Cozy Loft Studio** (`loft`) | 温かな左官壁と格天井のオーク材ワークショップ。中央トップライト、織りラグ、スタジオペンダント照明。 |
+| **Open-Air Terrace** (`terrace`) | 開放的な青空の下、木製手すりと琥珀色のフェストゥーンライトに囲まれたウッドデッキテラス。 |
 
 <p align="center">
-  <a href="https://solospace.net/products">
-    <img src="https://media.solospace.net/profiles/banners/u2-solocommu-banner-7XVznT2J9ghx.webp" alt="SoloSpace コミュニティ — インディー＆オープンソース向け Product Showcase" width="100%">
+  <a href="https://solospace.net/spaces">
+    <img src="https://cdn.solospace.net/assets/2026/solospace.net_select-room.png" alt="Sola Concierge と 4つの3D建築スタイルを表示する SoloSpace Select Room モーダル" width="100%">
   </a>
+  <br>
+  <sub><strong>Sola Concierge &amp; ルーム選択</strong> — Zen Pavilion、Glass Atrium、Cozy Loft Studio、Open-Air Terrace をロビーからワンクリック切替</sub>
 </p>
 
-- **Product Showcase（[solospace.net/products](https://solospace.net/products)）**：Micro-SaaS、AIアプリ、開発者向けユーティリティ、GitHubの無料・オープンソースリポジトリを掲載し、コミュニティからの応援投票（`▲` Upvote）や `1–5` 星レビューを獲得できます。Web上からはもちろん、ルーム内ツールバーの **Showcase** ボタンからも直接閲覧できます。
-- **公開 Builder Profile（`/u/@username`）**：現在の稼働ステータスバッジ（`Building`・`Open for Hire`・`Freelancing`）、SNSリンク、公開済みプロダクト、そして自分の3Dオフィスへ直接招待するボタンを備えた検索エンジン対応のプロフィールページを持てます。GitHub発の注目OSSツールは [@community](https://solospace.net/u/@community) でも紹介しています。
+### プラグイン型シーズナルイベントエンジン — Winter Cabin（`/christmas`）
+
+4つの常設建築すべてに非破壊で重ねられる6アンカーの **Seasonal Event Engine** は、音声や集中の妨げを一切加えずに季節の佇まいを添えます。ホリデーシーズン中（および **[solospace.net/christmas](https://solospace.net/christmas)** で通年公開中）は、**Christmas · Winter Cabin** レイヤーが適応型プロシージャル GLSL 石造り暖炉（Open-Air Terrace では屋外ファイヤーピット）、屋根を認識する 3D 降雪、雪景色の Zen Garden、そして North Illumination Plaza を演出します。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://solospace.net/christmas">
+        <img src="https://cdn.solospace.net/seasonal/christmas/solospace-christmas-2026-overview.png" alt="雪景色の Zen Garden と North Illumination Plaza を望む SoloSpace Winter Cabin 全景">
+      </a>
+      <br>
+      <sub><strong>Winter Cabin 全景</strong> — 雪の Zen Garden、鯉の池、North Illumination Plaza の光のアーチ、雪化粧の鳥居ゲート</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://solospace.net/christmas">
+        <img src="https://cdn.solospace.net/seasonal/christmas/solospace-christmas-2026-coffee-zone.png" alt="Sola Concierge と愛猫が迎える Winter Cabin Coffee Zone">
+      </a>
+      <br>
+      <sub><strong>Winter Cabin Coffee Zone</strong> — ツリーと48席 Work Zone の手前でビルダーを迎える Sola Concierge と愛猫</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## こんな方に最適です
+## コアワークスペース機能 & 座席保持ルール
 
-- **インディーハッカー・ソロプレナー・1人会社（OPC）**：孤独な作業から抜け出して仲間と並んで毎週プロダクトを前進させ、`/products` と `/u/@username` で通年の露出を築けます。
-- **フリーランスエンジニア・デザイナー・デジタルノマド**：カフェの騒音や固定枠の予約に縛られず、重い開発ツールと並行してもPCが熱くならない24時間オープンの静かなデスクを確保できます。
-- **独学者・研究者・テクニカルライター**：図書館のような程よい緊張感、`55/5分` ポモドーロ、付箋チェックリストを活用して長文の読解や執筆をやり切れます。
-- **少人数リモートスタートアップ・アクセラレーター生**：監視ツールや常時接続のビデオ会議に頼らず、集中時間を尊重した穏やかなチームの視覚的一体感を共有できます。
+| 機能 | 検証済み仕様（`v2.2.0`） | 日々の作業にもたらすメリット |
+| :--- | :--- | :--- |
+| **100% カメラオフ & マイクオフ** | タイピングやコーヒー休憩モーション付きのプロシージャル 3D Chibi / 2D Isometric Toon アバター。カメラ・マイク・画面権限は `0`（`Permissions-Policy` でカメラ・マイク・位置情報をブロック）、強制音声トラック `0`。 | 朝の始業から深夜のデプロイまで、写り込みの不安も音声疲れも WebRTC 負荷もなく快適に集中できます。 |
+| **4ゾーン・48席の静かな Work Zone** | 1ルームあたり `48` デスク・`48` チェア、4方向（`90°`）回転対応の `9` プロシージャル家具グループ、サーバー同期の離席位置、同時入室最大 `30` 名、頭上バブル `400px` 制限、Focus Mode 中のサイレント DM 未読バッジ。 | お気に入りの角席で、全体チャットやポップアップに邪魔されず長時間のコーディング・執筆・デザインに没頭できます。 |
+| **90分 Desk Hold・8時間 Away Ghost・VIP** | 席を立つとノートPCが残る **`90分`**（`5,400秒`）の Desk Hold が作動。接続切断時は半透明の **`8時間`**（`28,800秒`）**Away Ghost** が席を保持。**`VIP`** メンバーは休憩・切断・他ルーム訪問時も自動解放の対象外です。 | コーヒー休憩、ランチ、不安定なカフェ Wi-Fi でも確保したお気に入りの席を失いません。 |
+| **Auto Return to Desk（`B`）& Sola Concierge** | 部屋や庭のどこからでも **`B`** キー1つで `A*` 経路探索により予約デスクへ自動帰還（3D・2D 両対応）。1秒ゲストモード（`0` WebSocket）では **Sola Concierge** と愛猫がロビーで迎え、ワンクリックでルーム切替できます。 | 登録前に1秒で空気感を確かめ、休憩で散歩した後もワンキーで自分の席へ戻れます。 |
+| **時差式 55/5 ポモドーロ & タスク管理** | ルームごとに `:00` `:15` `:30` `:45` 開始で分散同期する `55分` 集中 / `5分` 休憩サイクル、クラウド同期の Sticky Notes 最大 `10` 枚、Daily Focus Stats（最大 `90日` 履歴）。 | 1日の作業を安定したスプリントに区切り、継続記録をそのままワークスペース内で振り返れます。 |
+| **Coffee Lounge・Zen Garden・鳥居ゲート** | **Coffee Lounge** や屋外 **Zen Garden** の石畳沿いでのみテキスト専用の空間吹き出しが開く設計。`Dawn / Day / Dusk / Night` 照明切替と、リロードなしで隣接ルームへ移動できる東西南北の **鳥居ゲート**（`◄ ROOM #num`）。 | 音声通話の気まずさなく気軽にテキスト休憩を取り、24時間稼働のルームを自由に巡れます。 |
+| **プライバシー名マスク & 2,000文字プロフィール** | 初期設定（`hide_real_names = true`）では `"Solopreneur"` として匿名表示。任意のタイミングで **Digital Business Card** と最大 `2,000` 文字のビルダー自己紹介を公開できます。 | デフォルトでは完全匿名で作業し、交流したいときだけ名刺を開示できます。 |
+
+---
+
+## ビルダーエコシステム：Product Showcase・AI Agent Skills・プロフィール
+
+SoloSpace はソロプレナー、ひとり会社（OPC）、少人数インディーチームの毎日の集中作業を、継続的なオーガニック発見と実用的な AI ワークフローへ直結させます（公開ディレクトリはすべて高速な 100% 英語 Blade SSR）：
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://solospace.net/products">
+        <img src="https://cdn.solospace.net/assets/2026/solospace.net_products.png" alt="27カテゴリの SoloSpace Product Showcase">
+      </a>
+      <br>
+      <sub><strong>Product Showcase（<code>/products</code>）</strong> — アップボート、星レビュー、料金フィルターを備えた27カテゴリの製品ディレクトリ</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://solospace.net/skills">
+        <img src="https://cdn.solospace.net/assets/2026/solospace.net_skills.png" alt="SoloSpace AI Agent Skills ディレクトリとプレイブック">
+      </a>
+      <br>
+      <sub><strong>AI Agent Skills Hub（<code>/skills</code>）</strong> — 6つのコーディングエージェント向け <code>SKILL.md</code> プレイブック＆CLIインストールコマンド</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://solospace.net/products">
+        <img src="https://cdn.solospace.net/assets/2026/solospace-coworking-day.png" alt="3D Work Zone 内のクリック可能な Multi-Maker Desk Product Showcase">
+      </a>
+      <br>
+      <sub><strong>Multi-Maker Desk Product Showcase</strong> — 着席ビルダーのモニター横に並ぶクリック可能な製品ロゴスタンド</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://solospace.net/u/@community">
+        <img src="https://cdn.solospace.net/assets/2026/solospace.net_user-page.png" alt="SoloSpace 公開 Proof-of-Work ビルダープロフィール">
+      </a>
+      <br>
+      <sub><strong>Proof-of-Work ビルダープロフィール（<code>/u/@username</code>）</strong> — 2,000文字バイオ、公開製品、ワンクリック3Dオフィス訪問</sub>
+    </td>
+  </tr>
+</table>
+
+- **27カテゴリ Product Showcase（[solospace.net/products](https://solospace.net/products)）& マルチメーカー・デスクロゴ**：Micro-SaaS、AI アプリ、開発者ツール、オープンソースプロジェクトを投稿し、コミュニティのアップボート（`▲`）、`1–5` 星レビュー、認証付き **Claim Ownership** を獲得できます。仮想ノートPCの横にクリック可能な製品ロゴスタンドを設置でき（ルーム内ボードは **`P`** キー）、メール固定の短縮招待リンク（`/i/{shortCode}`）で最大 **`15` 名の共同制作者** を招待し、チーム全員のデスクに共通バッジを表示できます。
+- **AI Agent Skills & Playbooks Hub（[solospace.net/skills](https://solospace.net/skills)）**：5カテゴリ（`marketing-cro`、`seo-aeo`、`coding-architecture`、`workflow-automation`、`product-strategy`）でコピー可能な CLI インストールコマンド付きの実戦 `SKILL.md` プレイブックを提供。**6つのコーディングエージェント**（`Claude Code`、`Cursor`、`OpenAI Codex`、`Windsurf`、`Perplexity`、`Gemini CLI`）に対応します。
+- **Proof-of-Work ビルダープロフィール（`/u/@username`）**：最大 `2,000` 文字の自己紹介、稼働ステータス（`Building`、`Open for Hire`、`Freelancing`）、SNSリンク、所有・共同制作プロダクト、公開 AI Skills、さらにワンクリックの **"Visit [Name]'s 3D Office"** ボタンを備えた検索インデックス対応プロフィール。厳選 OSS ツールは [@community](https://solospace.net/u/@community) から確認できます。
+- **公開集中ルーム（[solospace.net/spaces](https://solospace.net/spaces)）& 比較ガイド（[solospace.net/alternatives](https://solospace.net/alternatives)）**：4カテゴリ（`indie-hackers`、`developers`、`silent-study`、`general`）の公開ルームへワンクリック入室できるほか、**Gather.town**、**Focusmate**、**Flow Club**、**Caveday**、**StudyStream** との率直な比較ガイドを閲覧できます。
+
+---
+
+## こんな方におすすめ
+
+- **ひとり会社（OPC）・ソロプレナー・個人開発者・少人数チーム**：孤独による失速を防ぎながら毎日プロダクトを前進させ、`/skills` で開発を加速し、`/products`・マルチメーカー・デスクロゴ（最大 `15` 名）・`/u/@username` で通年の露出を積み上げたい方。
+- **リモートエンジニア・フリーランスデザイナー・デジタルノマド**：どのタイムゾーンからでも24時間使える静かなデスクと `0% CPU` バックグラウンドスリープで、VS Code・Docker・ローカル LLM・Figma と並行してもPCを静かに保ちたい方。
+- **ADHD 傾向やビデオ会議疲れのあるライター・研究者・学生**：カメラの視線や事前予約枠に縛られず、図書館のような静かなボディダブリング、`55/5` ポモドーロ、`10` 枚の付箋、`silent-study` ルームで集中したい方。
+- **分散型スタートアップ・制作スタジオ・アクセラレーターコホート（`2–50+` 席）**：監視的なカメラチェックや常時ビデオ通話ではなく、静かな Work Zone と専用プライベートルームで穏やかなチームの存在感を共有したい組織。
 
 ---
 
 ## クイックスタート（インストール不要・7言語対応）
 
-SoloSpace は主要なデスクトップ・モバイルブラウザ（Chrome、Safari、Firefox、Edge）でそのまま動作し、**7言語**（**English**、**Français**、**Deutsch**、**Español**、**日本語**、**한국어**、**简体中文**）のアプリ内UIに対応しています。
+SoloSpace はデスクトップ・モバイルの最新ブラウザ（Chrome、Safari、Firefox、Edge）でそのまま動作します。コアワークスペース（`/`）と5つの静的・法務ページは **7言語**（**English**、**Français**、**Deutsch**、**Español**、**日本語**、**한국어**、**简体中文**）に対応し、公開ディレクトリ（`/landing`、`/spaces`、`/products`、`/skills`、`/alternatives`、`/christmas`、`/blog`、`/u/@username`）は高速な 100% 英語 Blade SSR で配信されます。
 
-1. ブラウザで **[solospace.net](https://solospace.net)** を開きます。
-2. **Step Inside as Guest** をクリックすると、登録不要で1秒以内にライブの3D／2Dルームへ入室できます。
-3. **Work Zone** の空いているデスクをクリック（または `E` キー）して着席し作業を始めるか、**[専用デスクを登録](https://solospace.net/?register=1)** してユーザー名・集中履歴・**Builder Profile** を保存しましょう。
+1. ブラウザで **[solospace.net/ja](https://solospace.net/ja)** を開きます。
+2. **ゲストとして入室** をクリックすると、登録不要で1秒以内にスタジオへ入り **Sola Concierge** に迎えられます。
+3. **Work Zone** の **48席** の空きデスクをクリック（または **`E`** キー）して着席し、いつでも **`3D | 2D`** を切り替えられます。ハンドル名・集中履歴・付箋・ビルダープロフィールを保存するには **[常設デスクを予約](https://solospace.net/?register=1)** してください。
 
 ---
 
-## 操作方法＆ショートカット
+## 操作方法 & キーボードショートカット
 
-| キー／操作 | アクション |
+| 入力 / ショートカット | 動作 |
 | :--- | :--- |
-| **`W` `A` `S` `D` ／ 矢印キー** | ルーム内および庭園でアバターを移動 |
-| **左クリック（デスク／床／ドア）** | 家具を自動で避ける `A*` 経路探索で目的地へ移動 |
-| **`E`** | デスクに着席、離席（`90分` キープ）、またはドアを通過 |
-| **`Enter` または `/`** | チャット入力欄にフォーカス（**Coffee Lounge** と **Zen Garden** 石畳で有効） |
-| **`Esc`** | 開いているウィンドウを閉じる、または移動操作に戻る |
-| **`P`** | `⚡ SOLOSPACE` 透かし入りの高解像度スクリーンショットを撮影 |
-| **右クリック＋ドラッグ ／ ホイール** | カメラ視点のパン移動とズームイン・アウト |
-| **<code>3D &#124; 2D</code> スイッチ** | Three.js 3D表示と Phaser 4 2D表示をライブ切り替え |
-| **モバイルタッチ操作** | 自動表示される仮想ジョイスティックと着席／離席／チャットボタン |
+| **`W` `A` `S` `D` / 方向キー** | スタジオ、Coffee Lounge、Zen Garden 内でアバターを移動 |
+| **左クリック（デスク / 床 / ドア）** | 障害物を避ける自動 `A*` パスファインディング移動 |
+| **`E`** | 着席、離席（`90分` Desk Hold）、**Sola Concierge** と対話、またはドア移動 |
+| **`B`** | **Auto Return to Desk** — 3D・2D 両モードで予約済みチェアへワンキー `A*` 自動帰還 |
+| **`Enter` または `/`** | チャット入力にフォーカス（Coffee Lounge と Zen Garden で空間テキストバブル表示） |
+| **`P`** | **In-Game Product Showcase Board** を開閉 |
+| **`Shift+P` または `Ctrl+Shift+S`（`Cmd+Shift+S`）** | 切替可能な Warm Night Studio `SOLOSPACE` 透かし付きで高解像度 **ワークスペーススクリーンショット** を保存 |
+| **右クリック＋ドラッグ / スクロール** | カメラ角度の回転とズームイン・アウト |
+| **<code>3D &#124; 2D</code> ツールバースイッチ** | Three.js 内で 3D PBR Perspective と 2D Orthographic Isometric Vector-Toon を `0ms` 切替 |
+| **`Esc`** | 開いているモーダル・ドロワーを閉じて移動に戻る |
+| **モバイルタッチ操作** | 仮想ジョイスティックと状況に応じた着席・離席・チャットボタンを自動表示 |
 
 ---
 
-## バッテリーに優しい超軽量ブラウザ設計
+## 軽量エンジニアリング・プライバシー・ガバナンス
 
-VS Code、Docker、Android Studio、Figma などの重いツールと一緒に8時間開きっぱなしにしても、ファンが静かでバッテリー消費を最小限に抑える設計です：
+SoloSpace は重いローカル開発ツールの隣で一日中開いたまま使える軽さと、厳格なプライバシー設計を両立しています：
 
-- **コード分割されたデュアルWebGLレンダラー**：React、TypeScript、Three.js（3D）、Phaser 4（2D）で構築。現在選択している描画エンジンのみをネットワークから読み込むため、通信量とメモリを節約します。
-- **WebRTC映像・音声ストリーム負荷ゼロ**：ライブ映像や音声のエンコード／デコードを一切行わないため、CPUと回線への負荷がごくわずかに保たれます。
-- **GPU Instancing ＆ 距離連動LOD**：数百個の3Dデスク・樹木・石灯籠・花々を `THREE.InstancedMesh` で一括描画し、距離に応じたアニメーション制御と統合GPUに優しい軽量シェーダーを採用しています。
-- **バックグラウンド時 `0% CPU` 自動スリープ**：情報モーダルを開いたときやエディタ側のタブへ切り替えた瞬間に描画ループが自動停止し、リアルタイム空間WebSocketsが座席キープとルーム同期を維持します。
+- **単一 Unified Three.js Engine & WebRTC ゼロ**：1つの軽量 WebGL コンテキストで 3D PBR Perspective とシャドウレス 2D Orthographic Isometric Vector-Toon を描画し、映像・音声エンコード負荷はゼロです。
+- **GPU インスタンシング・Distance LOD・Backdrop Blur ゼロ**：数百のデスク・樹木・提灯・庭園オブジェクトを `THREE.InstancedMesh` でバッチ描画し、距離に応じたアニメーション間引きと Warm Night Studio 全UIでの **`0% backdrop-blur`** を徹底しています。
+- **自動 `0% CPU` バックグラウンドタブスリープ**：IDE やターミナル、デザインツールへタブを切り替えると描画ループが自動停止し、WebSocket のみがルーム状態と座席保持を維持します。
+- **セルフホストフォント & GeoIP GDPR 同意**：すべてのフォント（`Newsreader`、`IBM Plex Sans`、`JetBrains Mono`）を `@fontsource/*`（SIL OFL-1.1）で `100%` セルフホストし、**Google Fonts CDN への外部通信はゼロ**です。**`32` の EEA/UK/スイス対象国**では明示的な GeoIP Cookie 同意まで解析をデフォルトで遮断します。
+- **データポータビリティ & コミュニティ保護**：セルフサービスの JSON データエクスポート、アカウント削除の **`14日間`** 猶予期間、**EU DSA 第16条**準拠のコンテンツ報告、`/products/{slug}` での **Claim Ownership / DMCA** 手続きを実装しています。
 
 ---
 
-## 料金プラン＆チーム向けカスタム空間
+## 料金プラン・VIP & カスタムチームスペース
 
 | プラン | 料金 | 内容 |
 | :--- | :--- | :--- |
-| **Free Community Plan** *（個人向け）* | **`$0` ／ 月** *（永久無料）* | 世界中の24時間公開ルームでの集中時間無制限、クレジットカード不要、<code>3D &#124; 2D</code> ライブ切り替え、`90分間` の離席キープ、`4時間` の切断保護、`55/5` ポモドーロ＆同期付箋、公開 **Builder Profile**（`/u/@username`）、**Product Showcase**（`/products`）への掲載。 |
-| **Custom Team & Cohort Spaces** *（スタートアップ・制作会社・アクセラレーター向け）* | **個別見積もり**（[solospace.net/ja/contact](https://solospace.net/ja/contact)） | `2〜50名以上` のチーム向けアクセス制限付きプライベートルーム＆専用 **Zen Garden**、ブランドに合わせたカスタム `.glb` 3D／2D家具、専用招待リンク・サブドメイン、シングルサインオン（SSO）。 |
+| **無料コミュニティプラン** *（個人向け — `STANDARD`）* | **`$0` / 月** *（永久無料）* | 24時間公開ルームと4つの常設 3D 建築＋季節レイヤーでの無制限フォーカス、`0ms` <code>3D &#124; 2D</code> アイソメトリック切替、`0% CPU` スリープ、`48席` 静かな Work Zone、`90分` Desk Hold、`8時間` Away Ghost、`B` 自動帰還、`55/5` ポモドーロ、`10` 枚の Sticky Notes、Daily Focus Stats、公開 **Builder Profile**（`/u/@username`）、27カテゴリ **Product Showcase**（`/products`）＆マルチメーカー・デスクロゴ（最大 `15` 名）、**AI Agent Skills**（`/skills`）。クレジットカード不要。 |
+| **VIP 常設デスク & カスタムチーム / コホートスペース** *（スタートアップ・制作会社・アクセラレーター）* | **個別見積もり**（[solospace.net/ja/contact](https://solospace.net/ja/contact)） | **VIP Permanent Desk Hold**（`90分` 離席・`8時間` 切断による自動解放を永久免除、他ルーム訪問時も維持）およびアクセス制御付き専用プライベートルーム（`2–50+` 席）、カスタムブランディング、専用招待リンク、オンボーディング支援、SSO 相談。 |
 
 ---
 
-## プラットフォームリンク集＆AIエージェント対応エンドポイント
+## プラットフォームディレクトリ & AI エンドポイント
 
-### 主要Webページ
-- **ライブ 3D＆2D ワークスペース**: [https://solospace.net](https://solospace.net)
-- **公式 YouTube ビデオツアー**: [https://www.youtube.com/watch?v=B_AFPPoC7M8](https://www.youtube.com/watch?v=B_AFPPoC7M8)
-- **プラットフォーム概要**: [https://solospace.net/landing](https://solospace.net/landing)
-- **公開集中ルーム一覧**: [https://solospace.net/spaces](https://solospace.net/spaces)
-- **インディー＆OSS Product Showcase**: [https://solospace.net/products](https://solospace.net/products)
-- **Deep-Work ＆ リモートカルチャーブログ**: [https://solospace.net/blog](https://solospace.net/blog)（[RSSフィード](https://solospace.net/feed.xml)）
-- **ユーザーガイド＆ゾーンルール**: [https://solospace.net/ja/user-guide](https://solospace.net/ja/user-guide)
-- **SoloSpace について**: [https://solospace.net/ja/about](https://solospace.net/ja/about)
+### 主要 Web ページ
+- **3D & 2D アイソメトリックワークスペース**：[https://solospace.net/ja](https://solospace.net/ja)
+- **公式 YouTube ビデオツアー**：[https://www.youtube.com/watch?v=B_AFPPoC7M8](https://www.youtube.com/watch?v=B_AFPPoC7M8)
+- **プラットフォーム概要 & 比較**：[https://solospace.net/landing](https://solospace.net/landing)
+- **公開集中ルームディレクトリ**：[https://solospace.net/spaces](https://solospace.net/spaces)
+- **27カテゴリ Product Showcase**：[https://solospace.net/products](https://solospace.net/products)
+- **AI Agent Skills & Playbooks Hub**：[https://solospace.net/skills](https://solospace.net/skills)
+- **他サービス比較・代替ガイド**：[https://solospace.net/alternatives](https://solospace.net/alternatives)
+- **Christmas · Winter Cabin シーズナルショーケース**：[https://solospace.net/christmas](https://solospace.net/christmas)
+- **ディープワーク & ひとり会社（OPC）ブログ**：[https://solospace.net/blog](https://solospace.net/blog)（[RSS フィード](https://solospace.net/feed.xml)）
+- **ユーザーガイド・ショートカット・座席ルール**：[https://solospace.net/ja/user-guide](https://solospace.net/ja/user-guide)
+- **SoloSpace について**：[https://solospace.net/ja/about](https://solospace.net/ja/about)
 
-### AIアシスタント＆検索エージェント向け構造化ドキュメント
-SoloSpace は LLM、AI検索クローラー、ソフトウェア評価エージェント向けに構造化Markdown仕様を公開しています：
-- **AI向け要約ファイル（`llms.txt`）**: [https://solospace.net/llms.txt](https://solospace.net/llms.txt)
-- **完全版ライブ知識バンドル（`llms-full.txt`）**: [https://solospace.net/llms-full.txt](https://solospace.net/llms-full.txt) *（ルート `/` への `Accept: text/markdown` リクエストでも取得可能）*
-- **構造化料金仕様（`pricing.md`）**: [https://solospace.net/pricing.md](https://solospace.net/pricing.md)
+### AI アシスタント・エージェント向け機械可読リソース
+SoloSpace は LLM、検索クローラー、ソフトウェア評価エージェント向けにステートレス（`Set-Cookie` なし）な Markdown・JSON 仕様を公開しています：
+- **AI ディスカバリーカタログ（`.well-known/ai-catalog.json`）**：[https://solospace.net/.well-known/ai-catalog.json](https://solospace.net/.well-known/ai-catalog.json)
+- **簡潔な AI インデックス（`llms.txt`）**：[https://solospace.net/llms.txt](https://solospace.net/llms.txt)
+- **完全版ライブナレッジバンドル（`llms-full.txt`）**：[https://solospace.net/llms-full.txt](https://solospace.net/llms-full.txt) *（`Accept: text/markdown` コンテンツネゴシエーションにも対応）*
+- **構造化料金仕様（`pricing.md`）**：[https://solospace.net/pricing.md](https://solospace.net/pricing.md)
+- **XML サイトマップ（`sitemap.xml`）**：[https://solospace.net/sitemap.xml](https://solospace.net/sitemap.xml)
 
 ---
 
-## コミュニティ・フィードバック・サポート
+## コミュニティ・フィードバック & サポート
 
-本リポジトリは **SoloSpace** の公開コミュニティ窓口、プロダクトディレクトリ連携ハブ、および Issue トラッカーとして運用されています。不具合報告やUIの改善提案、機能リクエストを歓迎します：
+このリポジトリは **SoloSpace** の公開コミュニティハブ、プロダクトコンパニオン、および課題トラッカーです。世界中のビルダーからのバグ報告、UX フィードバック、機能提案を歓迎します：
 
-- **バグ報告・機能リクエスト**: [GitHubでIssueを作成する](https://github.com/solospace-net/solospace.net/issues)
-- **YouTube**: [公式ビデオツアー](https://www.youtube.com/watch?v=B_AFPPoC7M8) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
-- **X（Twitter）**: [@SoloSpaceNET](https://x.com/SoloSpaceNET)
-- **カスタムチーム空間の相談・サポート**: [solospace.net/ja/contact](https://solospace.net/ja/contact) · [hello@solospace.net](mailto:hello@solospace.net)
-- **プライバシーと利用規約**: [プライバシーポリシー](https://solospace.net/ja/privacy-policy) · [利用規約](https://solospace.net/ja/terms-of-service)
+- **バグ報告 & 機能リクエスト**：[GitHub で Issue を作成](https://github.com/solospace-net/solospace.net/issues)
+- **YouTube**：[公式ビデオツアー](https://www.youtube.com/watch?v=B_AFPPoC7M8) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
+- **Bluesky**：[@solospace.bsky.social](https://bsky.app/profile/solospace.bsky.social)
+- **Facebook**：[facebook.com/solospace.net](https://www.facebook.com/solospace.net)
+- **X (Twitter)**：[@SoloSpaceNET](https://x.com/SoloSpaceNET)
+- **チーム導入相談 & サポート**：[solospace.net/ja/contact](https://solospace.net/ja/contact) · [hello@solospace.net](mailto:hello@solospace.net)
+- **法務・プライバシー・DSA 保護**：[プライバシーポリシー](https://solospace.net/ja/privacy-policy) · [利用規約](https://solospace.net/ja/terms-of-service)
 
 ---
 
 <p align="center">
-  世界中のソロプレナー、インディーハッカー、深く集中して創るすべての人のために。<br>
-  <a href="https://solospace.net"><strong>SoloSpace — 一人で集中、でも孤独じゃない。</strong></a>
+  世界中のソロプレナー、ひとり会社、個人開発者、ディープワーカーのために。<br>
+  <a href="https://solospace.net/ja"><strong>SoloSpace — Work Solo, Never Alone.</strong></a>
 </p>
