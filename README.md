@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Work Beside Real Builders Worldwide. Keep Your Camera Closed All Day.</strong><br>
-  A featherlight Unified Three.js (3D PBR &amp; 2D Orthographic Isometric) virtual coworking space and maker ecosystem for solopreneurs, one-person companies (OPCs), indie hackers, remote engineers, writers, and small multi-maker teams.
+  A free, camera-free 3D &amp; 2D browser virtual coworking space and maker ecosystem running on a single Unified Three.js engine (<code>3D PBR Perspective</code> &amp; <code>2D Orthographic Isometric</code>) for solopreneurs, one-person companies (OPCs), indie hackers, remote engineers, writers, and small multi-maker teams.
 </p>
 
 <p align="center">
@@ -28,6 +28,7 @@
   <a href="https://solospace.net/privacy-policy"><img src="https://img.shields.io/badge/Camera_%26_Mic-0%25_Required-6EA88A?style=for-the-badge" alt="Zero Camera or Microphone Required"></a>
   <a href="https://solospace.net/pricing.md"><img src="https://img.shields.io/badge/Solo_Plan-%240_Free_Forever-3B3632?style=for-the-badge" alt="Free Forever for Individuals"></a>
   <a href="https://bsky.app/profile/solospace.bsky.social"><img src="https://img.shields.io/badge/Bluesky-%40solospace.bsky.social-0085FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Follow SoloSpace on Bluesky"></a>
+  <a href="https://www.linkedin.com/company/solospace-net/"><img src="https://img.shields.io/badge/LinkedIn-SoloSpace-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow SoloSpace on LinkedIn"></a>
 </p>
 
 <p align="center">
@@ -44,11 +45,11 @@
 
 <p align="center">
   <a href="https://solospace.net">
-    <img src="https://cdn.solospace.net/assets/2026/solospace.net_day.png" alt="SoloSpace v2.2.0 3D Virtual Coworking Space — 48-Desk Work Zone, Warm Night Studio HUD, and Desk Product Showcase" width="100%">
+    <img src="https://cdn.solospace.net/assets/v222/solospace-3D-overview.jpg" alt="SoloSpace v2.2.2 3D PBR Virtual Coworking Space — 4-Zone 48-Desk Silent Work Zone, Warm Night Studio HUD, Torii Gates, and Desk Product Showcase" width="100%">
   </a>
   <br>
   <sub>
-    <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>Watch the Official SoloSpace Video Tour on YouTube &rarr;</strong></a>
+    <strong>SoloSpace v2.2.2 — 3D PBR Studio Overview</strong> · 48-desk silent Work Zone, clean Warm Night Studio HUD (<code>3D | 2D</code> 0ms toggle), and clickable Desk Product Showcase · <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>Watch the Official Video Tour on YouTube &rarr;</strong></a>
   </sub>
 </p>
 
@@ -56,14 +57,14 @@
 
 ## What is SoloSpace?
 
-**SoloSpace** (`v2.2.0`, [solospace.net](https://solospace.net)) is a browser-based virtual coworking space and builder ecosystem powered by a single **Unified Three.js Engine** (`3D PBR Perspective` and `2D Orthographic Isometric Vector-Toon`). Built for solopreneurs, one-person companies (OPCs), indie hackers, remote engineers, writers, and ADHD or video-fatigued builders, SoloSpace delivers calm ambient body doubling alongside live peers worldwide — with zero webcam or microphone permissions, automatic `0% CPU` background tab sleep, **7 interface languages**, and a `$0` forever individual plan.
+> **SoloSpace** (`v2.2.2`, [solospace.net](https://solospace.net) · *Last verified: 2026-12-13*) is a free, browser-based virtual coworking space for solo builders, one-person companies (OPCs), indie hackers, and remote engineers that runs on a single **Unified Three.js engine** (`3D PBR Perspective` and `2D Orthographic Isometric`) with 100% camera-off and microphone-off ambient body doubling, 48-desk silent Work Zones, `0% CPU` background tab sleep, and an integrated Maker Product Showcase and AI Agent Skills hub.
 
-Working alone between four walls gradually erodes daily rhythm, while camera-on meetings and chat feeds fragment concentration and spin up laptop fans. SoloSpace models the quiet cadence of an architectural reading studio connected to a text-only **Coffee Lounge**, an outdoor **Zen Garden** with koi pond and Torii gates, a clickable **Multi-Maker Desk Product Showcase** (`/products`), and an **AI Agent Skills Hub** (`/skills`). Step inside in 1 second via zero-signup Guest Mode greeted by **Sola Concierge** and her Pet Cat, claim one of **48 desks** across **4 permanent 3D architectural shells**, lock into staggered `55/5` Pomodoro sprints, and share what you ship on a public Proof-of-Work profile (`/u/@username`).
+Working alone between four walls gradually erodes daily rhythm, while camera-on meetings and chat feeds fragment concentration and spin up laptop fans. SoloSpace models the quiet cadence of an architectural reading studio connected to a text-only **Coffee Lounge**, an outdoor **Zen Garden** with koi pond and Torii gates, a clickable **Multi-Maker Desk Product Showcase** (`/products`), and an **AI Agent Skills Hub** (`/skills`). Step inside in 1 second via zero-signup Guest Mode greeted by **Sola Concierge** and her Pet Cat, claim one of **48 desks** across **4 permanent 3D architectural shells**, work at your own unhurried pace with **`10` cloud-synced Sticky Notes** and **Daily Activity Stats (`14–90` days)**, and share what you ship on a public Proof-of-Work profile (`/u/@username`).
 
 ### Research-Backed Spatial Design
 
 - **Zero Nonverbal Video Overload**: Peer-reviewed research from the Stanford Virtual Human Interaction Lab (Prof. Jeremy Bailenson, *Technology, Mind, and Behavior*, 2021) documents four drivers of video-call exhaustion: prolonged close-up eye gaze, constant self-view mirror anxiety, restricted physical mobility inside a camera frame, and sustained cognitive load decoding video cues. SoloSpace eliminates all four by representing presence strictly through procedural 3D Chibi and 2D Isometric Toon avatars without ever requesting camera or microphone access.
-- **Protected Deep-Work Recovery**: Workplace attention studies at the University of California, Irvine (Prof. Gloria Mark et al.) show that knowledge workers need an average of **23 minutes and 15 seconds** to regain deep concentration after a single interruption. SoloSpace guards uninterrupted focus blocks through silent 48-desk Work Zones (`400px` proximity bubble cap) and strictly silent DM Focus Mode badges.
+- **Protected Deep-Work Recovery**: Workplace attention studies at the University of California, Irvine (Prof. Gloria Mark et al.) show that knowledge workers need an average of **23 minutes and 15 seconds** to regain deep concentration after a single interruption. SoloSpace guards uninterrupted focus blocks through silent 48-desk Work Zones (`400px` proximity bubble cap), strictly silent DM Focus Mode badges, and zero ticking countdown clocks or forced break bells.
 
 > *"Work Solo, Never Alone."*
 
@@ -71,41 +72,41 @@ Working alone between four walls gradually erodes daily rhythm, while camera-on 
 
 ## Official Video Tour
 
-See how builders enter a live studio in one click, claim a quiet desk in the **Work Zone**, switch between 3D and 2D modes, and walk through **Torii Garden Gates**:
+See how builders enter a live studio in one click, claim a quiet desk in the **Work Zone**, switch between 3D and 2D Isometric modes, and showcase their products right beside their virtual laptop:
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk">
-    <img src="https://cdn.solospace.net/assets/2026/solospace-working-day.png" alt="Watch SoloSpace Official Video Tour on YouTube" width="100%">
+    <img src="https://cdn.solospace.net/assets/2026/solospace-jack-team.jpg" alt="Watch SoloSpace Tour — Free 3D and 2D Isometric Browser Coworking and Desk Product Showcase on YouTube" width="100%">
   </a>
   <br>
-  <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>Watch "SoloSpace — Work Solo, Never Alone" on YouTube</strong></a>
+  <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>Watch "SoloSpace Tour — Free 3D &amp; 2D Isometric Browser Coworking + Desk Product Showcase" on YouTube</strong></a>
 </p>
 
 ---
 
 ## Unified Three.js Engine (3D PBR Perspective & 2D Orthographic Isometric)
 
-SoloSpace `v2.2.0` runs a single lightweight **Unified Three.js Engine** that toggles in **`0ms`** between two visual modes from the top `3D | 2D` HUD switch — with zero canvas teardown, zero page reload, and full continuity of your coordinates, desk reservation, room presence, and chat history:
+SoloSpace `v2.2.2` runs on a single lightweight **Unified Three.js Engine** (no separate legacy 2D sprite or tile renderer) that toggles in **`0ms`** between two visual perspectives from the top-right `3D | 2D` HUD switch — with zero canvas teardown, zero page reload, and full continuity of your coordinates, desk reservation, room presence, and chat history:
 
-- **3D PBR Perspective Mode**: Full architectural depth across 4 permanent studio shells, soft shadows, warm desk lamps, procedural Chibi avatars, glowing monitors, and calibrated `Dawn / Day / Dusk / Night` lighting.
-- **2D Orthographic Isometric Mode**: Crisp 3-band **Vector-Toon** cel-shading with `#1B1626` ink outlines, automatic **Isometric Cutaway** hiding obstructing roofs and walls, and disabled shadow maps for minimal GPU and battery draw on laptops and mobile devices.
+- **3D PBR Perspective Mode**: Full architectural depth across 4 permanent studio shells, soft shadows, warm amber desk lamps, procedural Chibi avatars, glowing code monitors, clickable 3D Desk Product Showcase standees, and calibrated `Dawn / Day / Dusk / Night` lighting.
+- **2D Orthographic Isometric Mode**: Crisp 3-band **Vector-Toon** cel-shading with `#1B1626` ink outlines, automatic **Isometric Cutaway** hiding obstructing roofs and walls to reveal the full floorplan, and disabled shadow maps for minimal GPU and battery draw on laptops and mobile devices.
 - **Automatic `0% CPU` Background Tab Sleep**: The moment you switch back to VS Code, Docker, or Figma — or open an in-app modal — the WebGL render loop automatically sleeps at `0% CPU/GPU` while real-time spatial WebSockets keep seat holds synchronized.
 
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://solospace.net">
-        <img src="https://cdn.solospace.net/assets/2026/solospace-working-night.png" alt="SoloSpace 3D Night Mode Work Zone with warm desk lamps">
+        <img src="https://cdn.solospace.net/assets/v222/solospace-2d-overview.jpg" alt="SoloSpace v2.2.2 2D Orthographic Isometric Vector-Toon Overview showing 48-desk Cozy Loft Studio, Sola Concierge in Coffee Zone, and Zen Garden Koi Pond">
       </a>
       <br>
-      <sub><strong>Night Mode Studio</strong> — Warm amber desk lamps, glowing code monitors, and calm late-night focus</sub>
+      <sub><strong>2D Orthographic Isometric Mode (Vector-Toon)</strong> — Automatic wall cutaway revealing all 48 desks, Sola Concierge in the Coffee Zone, and the Zen Garden Koi pond at ultra-low GPU draw</sub>
     </td>
     <td width="50%" align="center">
       <a href="https://solospace.net">
-        <img src="https://cdn.solospace.net/assets/2026/solospace.net_night.png" alt="SoloSpace Warm Night Studio HUD with 3D and 2D Isometric toggle">
+        <img src="https://cdn.solospace.net/assets/v222/solospace-3D-night.jpg" alt="SoloSpace v2.2.2 3D PBR Night Mode with warm desk lamps, clickable Desk Product Showcase logos, VIP badge, and translucent Away Ghost">
       </a>
       <br>
-      <sub><strong>Warm Night Studio HUD</strong> — Zero-blur solid surfaces, <code>3D | 2D</code> 0ms toggle, Pomodoro timer, and clickable Desk Product Showcase</sub>
+      <sub><strong>3D PBR Night Mode &amp; Warm Night Studio HUD</strong> — Warm amber desk lamps, zero-blur solid UI, clickable Desk Product Showcase badges, <code>[VIP]</code> permanent desk, and translucent 8h Away Ghost</sub>
     </td>
   </tr>
 </table>
@@ -114,7 +115,7 @@ SoloSpace `v2.2.0` runs a single lightweight **Unified Three.js Engine** that to
 
 ## 4 Permanent 3D Architectural Shells & Seasonal Event Engine
 
-Every public room in SoloSpace is built on a shared 4-zone, 48-desk layout wrapped in one of **4 permanent year-round 3D architectural shells**. Switch rooms anytime via **Sola Concierge** in the lobby, the `Select Room` modal, `/spaces`, or 4-direction **Torii Garden Gates**:
+Every public room in SoloSpace is built on a shared 4-zone, **48-desk / 48-builder** layout wrapped in one of **4 permanent year-round 3D architectural shells**. Switch rooms anytime via **Sola Concierge** in the lobby, the `Select Room` modal, `/spaces`, or 4-direction **Torii Garden Gates**:
 
 | Architectural Shell | Studio Character |
 | :--- | :--- |
@@ -122,14 +123,6 @@ Every public room in SoloSpace is built on a shared 4-zone, 48-desk layout wrapp
 | **Glass Atrium** (`atrium`) | Vaulted steel-and-glass conservatory flooded with open skylight and clean architectural linear LEDs. |
 | **Cozy Loft Studio** (`loft`) | Warm plaster and coffered oak workshop with a central skylight spine, woven rugs, and studio pendants. |
 | **Open-Air Terrace** (`terrace`) | Open-sky hardwood terrace bordered by warm timber balustrades and glowing amber festoon lights. |
-
-<p align="center">
-  <a href="https://solospace.net/spaces">
-    <img src="https://cdn.solospace.net/assets/2026/solospace.net_select-room.png" alt="SoloSpace Select Room Modal with Sola Concierge and 4 Architectural Shells" width="100%">
-  </a>
-  <br>
-  <sub><strong>Sola Concierge &amp; Room Selector</strong> — Instant 1-click lobby room switching across Zen Pavilion, Glass Atrium, Cozy Loft Studio, and Open-Air Terrace</sub>
-</p>
 
 ### Pluggable Seasonal Event Engine — Winter Cabin (`/christmas`)
 
@@ -158,13 +151,13 @@ Layered non-destructively across all 4 permanent architectures, SoloSpace's 6-an
 
 ## Core Workspace Mechanics & Seat Persistence
 
-| Capability | Verified Specification (`v2.2.0`) | What It Means for Your Workday |
+| Capability | Verified Specification (`v2.2.2` · Verified `2026-12-13`) | What It Means for Your Workday |
 | :--- | :--- | :--- |
 | **100% Camera-Off & Mic-Off Presence** | Procedural 3D Chibi and 2D Isometric Toon avatars with typing and coffee-sipping states; `0` webcam, mic, or screen permissions (`Permissions-Policy` blocks camera, mic, and geolocation); `0` forced audio tracks. | Work comfortably from morning standup to midnight deploy with zero mirror anxiety, zero audio clutter, and zero WebRTC drain. |
-| **4-Zone, 48-Desk Silent Work Zone** | `48` desks and `48` chairs per room across 4 quiet zones, `9` procedural 4-way (`90°`) furniture groups, server-synced exit positions, up to `30` concurrent builders per room, `400px` proximity bubble cap, and silent DM Focus Mode unread badges. | Claim your preferred desk corner and stay immersed across multi-hour coding, writing, or design sprints without room-wide chatter or popup interruptions. |
-| **90m Desk Hold, 8h Away Ghost & VIP** | Standing up activates a **`90-minute`** (`5,400s`) Desk Hold with your laptop on the desk; disconnects trigger a translucent **`8-hour`** (`28,800s`) **Away Ghost** holding your chair; **`VIP`** members are permanently exempt from idle/away cleanup across breaks, disconnects, and visits to other rooms. | Grab coffee, take lunch, or ride out unstable cafe Wi-Fi without losing your reserved desk. |
-| **Auto Return to Desk (`B`) & Sola Concierge** | Press **`B`** anywhere in the room or garden to A* pathfind straight back to your reserved chair across both 3D and 2D Isometric views; enter via 1-second Guest Mode (`0` WebSockets) greeted by **Sola Concierge** and her Pet Cat for 1-click lobby room switching. | Preview the studio in 1 second before signing up, stroll freely on breaks, and return to your exact desk in a single keystroke. |
-| **Staggered 55/5 Pomodoro & Task Tools** | Deterministic `55-minute` focus / `5-minute` break cycles staggered at `:00`, `:15`, `:30`, and `:45` across rooms, paired with up to `10` cloud-synced Sticky Notes and Daily Focus Stats (up to `90-day` history). | Structure daily execution into rhythmic sprints and track consistency directly inside your workspace tab. |
+| **4-Zone, 48-Desk Silent Work Zone** | **`48` desks, `48` chairs, and `48` concurrent builders per room** (`max_slots = 48`), **Soft-Fill `80%`** auto-allocation (`38 / 48` target), automatic **`24-hour`** (`86,400s`) offline room unassignment for non-seated users, `9` procedural 4-way (`90°`) furniture groups, `400px` proximity bubble cap, and silent DM Focus Mode unread badges. | Claim your preferred desk corner in lively yet uncluttered rooms and stay immersed across multi-hour coding, writing, or design blocks without room-wide chatter or popup interruptions. |
+| **90m Desk Hold, 8h Away Ghost & VIP** | Standing up activates a **`90-minute`** (`5,400s`) Desk Hold with your laptop on the desk; disconnects trigger a translucent **`8-hour`** (`28,800s`) **Away Ghost** holding your chair; **`VIP`** members are permanently exempt from idle and away cleanup across breaks, disconnects, and visits to other rooms. | Grab coffee, take lunch, or ride out unstable cafe Wi-Fi without losing your reserved desk. |
+| **Auto Return to Desk (`B`) & Sola Concierge** | Press **`B`** anywhere in the room or garden to `A*` pathfind straight back to your reserved chair across both 3D and 2D Isometric views; enter via 1-second Guest Mode (`0` WebSockets) greeted by **Sola Concierge** and her Pet Cat for 1-click lobby room switching. | Preview the studio in 1 second before signing up, stroll freely on breaks, and return to your exact desk in a single keystroke. |
+| **Self-Paced Deep Work, Sticky Notes & Stats** | Calm, self-paced focus (no built-in countdown timers or forced break bells), paired with up to **`10`** cloud-synced LocalStorage-First **Sticky Notes** (`300` chars each, text & checklist modes) and **Daily Activity Stats** (`14–90` day history of active and ghost time). | Work in your own natural flow state without a ticking HUD clock breaking deep work, while tracking tasks and daily consistency right inside your workspace tab. |
 | **Coffee Lounge, Zen Garden & Torii Gates** | Text-only spatial speech bubbles open along the **Coffee Lounge** and outdoor **Zen Garden** koi pond path; cycle calibrated `Dawn / Day / Dusk / Night` lighting; walk through North, South, East, or West **Torii Garden Gates** (`◄ ROOM #num`) into neighboring rooms without page reloads. | Take low-pressure text breaks on your own terms and explore active 24/7 rooms effortlessly. |
 | **Privacy Name Masking & 2,000-Char Bio** | Default Privacy Name Masking (`hide_real_names = true`) masks your identity under `"Solopreneur"` until you opt in to share your **Digital Business Card** and up to `2,000`-character Builder Bio. | Co-work in complete anonymity by default and network only when you choose to open up. |
 
@@ -172,56 +165,55 @@ Layered non-destructively across all 4 permanent architectures, SoloSpace's 6-an
 
 ## Builder Ecosystem: Product Showcase, AI Agent Skills & Profiles
 
-SoloSpace connects daily deep-work sprints for solopreneurs, One-Person Companies (OPCs), and small indie teams directly to evergreen organic discovery and practical AI workflows — all served via fast, 100% English Blade SSR pages:
+SoloSpace connects daily deep-work sessions for solopreneurs, One-Person Companies (OPCs), and small indie teams directly to evergreen organic discovery and practical AI workflows — all served via fast, 100% English Blade SSR pages:
 
 <table>
   <tr>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="https://solospace.net/products">
         <img src="https://cdn.solospace.net/assets/2026/solospace.net_products.png" alt="SoloSpace 27-Category Maker Product Showcase">
       </a>
       <br>
-      <sub><strong>Product Showcase (<code>/products</code>)</strong> — 27-category maker directory with upvotes, star reviews, and pricing filters</sub>
+      <sub><strong>Product Showcase (<code>/products</code>)</strong> — 27-category maker directory with upvotes, star reviews &amp; up to 5 YouTube embeds</sub>
     </td>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="https://solospace.net/skills">
         <img src="https://cdn.solospace.net/assets/2026/solospace.net_skills.png" alt="SoloSpace AI Agent Skills Directory and Playbooks">
       </a>
       <br>
       <sub><strong>AI Agent Skills Hub (<code>/skills</code>)</strong> — Curated <code>SKILL.md</code> playbooks &amp; CLI install commands for 6 coding agents</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://solospace.net/products">
-        <img src="https://cdn.solospace.net/assets/2026/solospace-coworking-day.png" alt="SoloSpace Multi-Maker Clickable Desk Product Showcase in 3D Work Zone">
-      </a>
-      <br>
-      <sub><strong>Multi-Maker Desk Product Showcase</strong> — Clickable product logo standees right beside seated builders' monitors</sub>
-    </td>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="https://solospace.net/u/@community">
         <img src="https://cdn.solospace.net/assets/2026/solospace.net_user-page.png" alt="SoloSpace Public Proof-of-Work Builder Profile">
       </a>
       <br>
-      <sub><strong>Proof-of-Work Builder Profile (<code>/u/@username</code>)</strong> — 2,000-char bio, shipped products, and 1-click 3D office teleport</sub>
+      <sub><strong>Builder Profile (<code>/u/@username</code>)</strong> — 2,000-char bio, shipped products &amp; 1-click 3D office teleport</sub>
     </td>
   </tr>
 </table>
 
-- **27-Category Product Showcase ([solospace.net/products](https://solospace.net/products)) & Multi-Maker Desk Logos**: Submit your Micro-SaaS, AI apps, developer utilities, and open-source tools for community upvotes (`▲`), `1–5` star reviews, and verified **Claim Ownership** controls. Pin your active product's clickable logo standee directly beside your virtual laptop (or browse trending launches in-world via shortcut **`P`**), and invite up to **`15` co-makers** via email-locked `/i/{shortCode}` links so every teammate displays the shared product badge on their desk.
+- **27-Category Product Showcase ([solospace.net/products](https://solospace.net/products)) & Multi-Maker Desk Logos**: Submit your Micro-SaaS, AI apps, developer utilities, and open-source tools for atomic community upvotes (`▲`), `1–5` star reviews, **YouTube Multi-Embed (up to `5` video links per listing)**, and verified **Claim Ownership** controls. Pin your active product's clickable logo standee directly beside your virtual laptop (or browse trending launches in-world via shortcut **`P`**), and invite up to **`15` approved co-makers** via private email-locked Multi-Maker Team invite links so every teammate displays the shared product badge on their desk.
 - **AI Agent Skills & Playbooks Hub ([solospace.net/skills](https://solospace.net/skills))**: Browse production-tested English `SKILL.md` workflows with copyable CLI install commands across 5 categories (`marketing-cro`, `seo-aeo`, `coding-architecture`, `workflow-automation`, `product-strategy`) supporting **6 coding agents**: `Claude Code`, `Cursor`, `OpenAI Codex`, `Windsurf`, `Perplexity`, and `Gemini CLI`.
 - **Proof-of-Work Builder Profiles (`/u/@username`)**: Claim a search-indexed public profile displaying your bio (up to `2,000` characters), availability badge (`Building`, `Open for Hire`, `Freelancing`), social links, owned and co-maker products, published AI skills, and a 1-click **"Visit [Name]'s 3D Office"** teleport CTA. Follow [@community](https://solospace.net/u/@community) for curated community open-source tools.
-- **Public Focus Rooms ([solospace.net/spaces](https://solospace.net/spaces)) & Competitor Comparisons ([solospace.net/alternatives](https://solospace.net/alternatives))**: Browse indexable public rooms across 4 niches (`indie-hackers`, `developers`, `silent-study`, `general`) with 1-click teleport, and read honest side-by-side evaluations against **Gather.town**, **Focusmate**, **Flow Club**, **Caveday**, and **StudyStream**.
+- **Public Focus Rooms ([solospace.net/spaces](https://solospace.net/spaces)) & Competitor Comparisons ([solospace.net/alternatives](https://solospace.net/alternatives))**: Browse indexable public 48-desk rooms across 4 niches (`indie-hackers`, `developers`, `silent-study`, `general`) with 1-click teleport, and read candid side-by-side evaluations against **Gather.town**, **Focusmate**, **Flow Club**, **Caveday**, and **StudyStream**.
 
 ---
 
-## Who SoloSpace Is Built For
+## Best For vs. Choose Another Tool
 
-- **One-Person Companies (OPCs), Solopreneurs, Indie Hackers & Small Multi-Maker Teams**: Sustain daily shipping momentum beside fellow makers without isolation burnout, accelerate workflows with `/skills`, and build year-round visibility across `/products`, clickable Multi-Maker Desk Logos (up to `15` co-makers), and `/u/@username`.
-- **Remote Software Engineers, Freelance Designers & Digital Nomads**: Drop into a quiet 24/7 browser desk from any time zone with `0% CPU` background tab sleep so laptop fans stay quiet alongside VS Code, Docker, local LLMs, and Figma.
-- **Writers, Researchers & Students with ADHD or Video-Call Fatigue**: Rely on quiet library-style ambient body doubling, staggered `55/5` Pomodoro blocks, `10` synced Sticky Notes, and `silent-study` rooms with zero webcam pressure or rigid booking calendars.
-- **Distributed Startups, Boutique Agencies & Accelerator Cohorts (`2–50+` seats)**: Share calm visual team presence with enforced silent Work Zones and custom private spaces rather than intrusive webcam checks or all-day video calls.
+*Decision Matrix · Last verified: `2026-12-13` — read all 5 full head-to-head evaluations at [solospace.net/alternatives](https://solospace.net/alternatives).*
+
+SoloSpace is intentionally 100% camera-off, microphone-off, self-paced, and `$0` forever for independent work. Use the matrix below to see when SoloSpace fits best — and when a video-first tool is the stronger choice:
+
+| Work Style or Need | Recommendation | Why It Fits |
+| :--- | :--- | :--- |
+| **Solo builders, OPC founders & indie hackers** | **Best for SoloSpace** | Silent 48-desk rooms at `$0/month` forever, `10` synced Sticky Notes, clickable Multi-Maker Desk Product Showcase (up to `15` co-makers), Proof-of-Work `/u/@username` profile, and CLI-ready `/skills` playbooks. |
+| **Remote engineers & freelance designers** | **Best for SoloSpace** | Zero WebRTC drain, `0% CPU` background tab sleep next to VS Code / Docker / Figma, `0ms` 2D Isometric toggle, `90m` Desk Hold, and `8h` Away Ghost disconnect protection. |
+| **ADHD or Zoom-fatigued writers & students** | **Best for SoloSpace** | Drop-in 24/7 ambient body doubling with zero camera pressure, no forced countdown timers or booking calendars, instant 1-second Guest Mode, and default `"Solopreneur"` privacy masking. |
+| **Remote teams needing live voice & video huddles** | **Choose Gather.town or Zoom** | SoloSpace never opens mics or webcams; choose synchronous meeting offices for walk-up voice calls and whiteboards ([SoloSpace vs. Gather.town](https://solospace.net/alternatives/gather-town)). |
+| **Strict 1-on-1 live webcam verbal accountability** | **Choose Focusmate** | If booked calendar commitments and stating goals out loud on camera unlock your momentum, 1-on-1 video pairing fits better ([SoloSpace vs. Focusmate](https://solospace.net/alternatives/focusmate)). |
+| **Hosted group video sprints or webcam study halls** | **Choose Flow Club, Caveday, or StudyStream** | Pick facilitated group sessions if you prefer live hosts, music playlists, or student webcam grids ([Flow Club](https://solospace.net/alternatives/flow-club), [Caveday](https://solospace.net/alternatives/caveday), [StudyStream](https://solospace.net/alternatives/studystream)). |
 
 ---
 
@@ -230,8 +222,8 @@ SoloSpace connects daily deep-work sprints for solopreneurs, One-Person Companie
 SoloSpace runs directly in modern desktop and mobile browsers (Chrome, Safari, Firefox, Edge) with zero download. The core workspace (`/`) and 5 static/legal pages are localized across **7 interface languages** (**English**, **Français**, **Deutsch**, **Español**, **日本語**, **한국어**, and **简体中文**), while all public directories (`/landing`, `/spaces`, `/products`, `/skills`, `/alternatives`, `/christmas`, `/blog`, `/u/@username`) are served in fast 100% English Blade SSR.
 
 1. Open **[solospace.net](https://solospace.net)** in your browser.
-2. Click **Step Inside as Guest** to enter a live studio in 1 second greeted by **Sola Concierge** — zero sign-up required.
-3. Click any of the **48 open desks** in the **Work Zone** (or press **`E`**) to sit down and start focusing, toggle **`3D | 2D`** anytime, or **[Reserve a Permanent Desk](https://solospace.net/?register=1)** to save your handle, focus history, Sticky Notes, and Builder Profile.
+2. Click **Step Inside as Guest** to enter a live studio in 1 second greeted by **Sola Concierge** (`0` WebSocket overhead) — zero sign-up required.
+3. Click any of the **48 open desks** in the **Work Zone** (or press **`E`**) to sit down and start focusing, toggle **`3D | 2D`** anytime, or **[Reserve a Permanent Desk](https://solospace.net/?register=1)** to save your handle, Daily Activity Stats, Sticky Notes, and Builder Profile.
 
 ---
 
@@ -243,9 +235,10 @@ SoloSpace runs directly in modern desktop and mobile browsers (Chrome, Safari, F
 | **Left-Click (Desk / Floor / Door)** | Automatic `A*` obstacle pathfinding to the target spot |
 | **`E`** | Sit at a desk, stand up (`90m` Desk Hold), interact with **Sola Concierge**, or open a room door |
 | **`B`** | **Auto Return to Desk** — 1-key `A*` pathfinding straight back to your reserved chair across both 3D and 2D Isometric modes |
-| **`Enter` or `/`** | Focus chat input (spatial text bubbles active in the Coffee Lounge and Zen Garden) |
+| **`Enter` or `/`** | Focus Quick Chat input (spatial text bubbles active in the Coffee Lounge and Zen Garden) |
 | **`P`** | Open or close the **In-Game Product Showcase Board** |
 | **`Shift+P` or `Ctrl+Shift+S` (`Cmd+Shift+S`)** | Capture a high-resolution **Workspace Screenshot** with toggleable Warm Night Studio `SOLOSPACE` watermark |
+| **TopBar SoloSpace Logo** *(signed in)* | Snap camera smoothly back to your avatar |
 | **Right-Click + Drag / Scroll** | Orbit camera angle and zoom in or out |
 | **<code>3D &#124; 2D</code> Toolbar Switch** | `0ms` live toggle between 3D PBR Perspective and 2D Orthographic Isometric Vector-Toon inside Three.js |
 | **`Esc`** | Close active modal or drawer and return to avatar movement |
@@ -265,12 +258,15 @@ SoloSpace is engineered to stay open all day alongside heavy local dev tools whi
 
 ---
 
-## Pricing, VIP & Custom Team Spaces
+## Pricing, Guest Mode, VIP & Custom Team Spaces
 
-| Plan | Price | Included |
-| :--- | :--- | :--- |
-| **Free Community Plan** *(Individuals — `STANDARD`)* | **`$0` / month** *(Free Forever)* | Unlimited daily focus hours across 24/7 public rooms and all 4 permanent 3D architectural shells + Seasonal Event overlays, `0ms` <code>3D &#124; 2D</code> Isometric switching, `0% CPU` background sleep, `48-desk` silent Work Zones, `90-minute` Desk Hold, `8-hour` Away Ghost protection, `B` Auto Return to Desk, `55/5` Pomodoro, `10` Sticky Notes, Daily Focus Stats, public **Builder Profile** (`/u/@username`), 27-category **Product Showcase** (`/products`) with Multi-Maker Desk Logos (up to `15` co-makers), and **AI Agent Skills** (`/skills`). No credit card required. |
-| **VIP Permanent Desk & Custom Team / Cohort Spaces** *(Startups, Agencies & Accelerators)* | **Custom Inquiry** via [solospace.net/contact](https://solospace.net/contact) | **VIP Permanent Desk Hold** (permanently exempt from `90m` idle and `8h` away seat cleanup, preserved even while visiting other rooms) and access-controlled private team or cohort spaces (`2–50+` seats) with custom room branding, dedicated invite links, onboarding support, and SSO inquiry options. |
+*Verified `v2.2.2` pricing specification (`2026-12-13`) — full machine-readable quotas at [solospace.net/pricing.md](https://solospace.net/pricing.md).*
+
+| Plan | Price | Room Capacity & Seat Hold | Included |
+| :--- | :--- | :--- | :--- |
+| **Guest Mode** *(Instant Tour)* | **`$0`** *(No signup, no card, `0` WebSockets)* | Preview across 3D & 2D Isometric modes greeted by Sola Concierge | Instant 1-second browser tour to feel the studio vibe before creating a free account to reserve a persistent desk. |
+| **Free Community Plan** *(Individuals — `STANDARD`)* | **`$0` / month** *(Free Forever — no credit card, no trial expiration)* | Unlimited 24/7 public rooms across all 4 shells; **48 desks / 48 concurrent builders per room** (`Soft-Fill 80% = 38 / 48`); **`90-minute`** Desk Hold + **`8-hour`** Away Ghost | Unlimited self-paced daily focus hours, `0ms` <code>3D &#124; 2D</code> Isometric switching, `0% CPU` background sleep, Seasonal Event overlays, `B` Auto Return to Desk, `10` cloud-synced Sticky Notes (`300` chars), Daily Activity Stats (`14–90d`), public **Builder Profile** (`/u/@username`), 27-category **Product Showcase** (`/products`, up to `5` YouTube embeds) with Multi-Maker Desk Logos (up to `15` approved co-makers), and **AI Agent Skills** (`/skills`). |
+| **VIP Permanent Desk & Custom Team / Cohort Spaces** *(Startups, Agencies & Accelerators)* | **Custom Inquiry** via [solospace.net/contact](https://solospace.net/contact) or `hello@solospace.net` | **VIP Permanent Desk Hold** (exempt from `90m` idle and `8h` away cleanup, preserved even while visiting other rooms) & private rooms (`2–50+` seats) | Access-controlled private team or cohort spaces with custom architecture selection, custom room branding, dedicated invite links, onboarding support, and SSO inquiry options. |
 
 ---
 
@@ -287,27 +283,28 @@ SoloSpace is engineered to stay open all day alongside heavy local dev tools whi
 - **Christmas · Winter Cabin Seasonal Showcase**: [https://solospace.net/christmas](https://solospace.net/christmas)
 - **Deep-Work & One-Person Company (OPC) Blog**: [https://solospace.net/blog](https://solospace.net/blog) ([RSS Feed](https://solospace.net/feed.xml))
 - **User Guide, Shortcuts & Seat Rules**: [https://solospace.net/user-guide](https://solospace.net/user-guide)
-- **About SoloSpace**: [https://solospace.net/about](https://solospace.net/about)
+- **About SoloSpace & Decision Matrix**: [https://solospace.net/about](https://solospace.net/about)
 
 ### Machine-Readable Knowledge for AI Assistants & Agents
 SoloSpace publishes stateless (zero `Set-Cookie`) Markdown and JSON specifications for LLMs, search crawlers, and software evaluation agents:
 - **AI Discovery Catalog (`.well-known/ai-catalog.json`)**: [https://solospace.net/.well-known/ai-catalog.json](https://solospace.net/.well-known/ai-catalog.json)
 - **Concise AI Index (`llms.txt`)**: [https://solospace.net/llms.txt](https://solospace.net/llms.txt)
-- **Full Live Knowledge Bundle (`llms-full.txt`)**: [https://solospace.net/llms-full.txt](https://solospace.net/llms-full.txt) *(also served via `Accept: text/markdown` content negotiation)*
+- **Full Live Knowledge Bundle (`llms-full.txt`)**: [https://solospace.net/llms-full.txt](https://solospace.net/llms-full.txt) *(also served via `Accept: text/markdown` content negotiation on `/` and `/landing`)*
 - **Structured Pricing Specification (`pricing.md`)**: [https://solospace.net/pricing.md](https://solospace.net/pricing.md)
 - **XML Sitemap (`sitemap.xml`)**: [https://solospace.net/sitemap.xml](https://solospace.net/sitemap.xml)
 
 ---
 
-## Community, Feedback & Support
+## Community, Official Channels & Support
 
 This repository serves as the public community hub, product companion, and issue tracker for **SoloSpace**. Bug reports, UX feedback, and feature discussions from builders worldwide are welcome:
 
 - **Bug Reports & Feature Requests**: [Open an Issue on GitHub](https://github.com/solospace-net/solospace.net/issues)
 - **YouTube**: [Official Video Tour](https://www.youtube.com/watch?v=vlaY17tCKOk) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
+- **LinkedIn**: [linkedin.com/company/solospace-net](https://www.linkedin.com/company/solospace-net/)
 - **Bluesky**: [@solospace.bsky.social](https://bsky.app/profile/solospace.bsky.social)
-- **Facebook**: [facebook.com/solospace.net](https://www.facebook.com/solospace.net)
 - **X (Twitter)**: [@SoloSpaceNET](https://x.com/SoloSpaceNET)
+- **Facebook**: [facebook.com/solospace.net](https://www.facebook.com/solospace.net)
 - **Custom Team Inquiries & Support**: [solospace.net/contact](https://solospace.net/contact) · [hello@solospace.net](mailto:hello@solospace.net)
 - **Legal, Privacy & DSA Safeguards**: [Privacy Policy](https://solospace.net/privacy-policy) · [Terms of Service](https://solospace.net/terms-of-service)
 

@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>与全球真实创作者并肩专注，全天无需开启摄像头。</strong><br>
-  基于单一轻量 Unified Three.js 引擎（3D PBR 透视与 2D 正交等距卡通）的浏览器虚拟共享办公空间与创作者生态，专为超级个体、一人公司（OPC）、独立开发者、远程工程师、写作者及小型共创团队打造。
+  一款免费、零摄像头的浏览器 3D &amp; 2D 虚拟共享办公空间与创作者生态，基于单一轻量 Unified Three.js 引擎（<code>3D PBR Perspective</code> 与 <code>2D Orthographic Isometric</code>），专为超级个体、一人公司（OPC）、独立开发者、远程工程师、写作者及小型共创团队打造。
 </p>
 
 <p align="center">
@@ -23,16 +23,17 @@
 
 <p align="center">
   <a href="https://solospace.net/zh"><img src="https://img.shields.io/badge/Live_Workspace-solospace.net-D99B52?style=for-the-badge&logo=googlechrome&logoColor=121110" alt="实时工作空间"></a>
-  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><img src="https://img.shields.io/badge/Watch_Video_Demo-YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="在 YouTube 观看 SoloSpace 视频演示"></a>
+  <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><img src="https://img.shields.io/badge/Watch_Video_Demo-YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="在 YouTube 观看 SoloSpace 视频演示"></a>
   <a href="https://solospace.net/landing"><img src="https://img.shields.io/badge/Engine-Unified_Three.js_%7C_3D_%26_2D_Iso-1A1816?style=for-the-badge&logo=threedotjs&logoColor=F2EDE6" alt="Unified Three.js 3D 与 2D 等距引擎"></a>
   <a href="https://solospace.net/zh/privacy-policy"><img src="https://img.shields.io/badge/Camera_%26_Mic-0%25_Required-6EA88A?style=for-the-badge" alt="无需摄像头和麦克风"></a>
   <a href="https://solospace.net/pricing.md"><img src="https://img.shields.io/badge/Solo_Plan-%240_Free_Forever-3B3632?style=for-the-badge" alt="个人永久免费"></a>
   <a href="https://bsky.app/profile/solospace.bsky.social"><img src="https://img.shields.io/badge/Bluesky-%40solospace.bsky.social-0085FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="在 Bluesky 关注 SoloSpace"></a>
+  <a href="https://www.linkedin.com/company/solospace-net/"><img src="https://img.shields.io/badge/LinkedIn-SoloSpace-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="在 LinkedIn 关注 SoloSpace"></a>
 </p>
 
 <p align="center">
   <a href="https://solospace.net/zh"><strong>以访客身份进入</strong></a> ·
-  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>观看视频演示</strong></a> ·
+  <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>观看视频演示</strong></a> ·
   <a href="https://solospace.net/?register=1">预订专属工位</a> ·
   <a href="https://solospace.net/spaces">探索专注房间</a> ·
   <a href="https://solospace.net/products">Product Showcase</a> ·
@@ -44,11 +45,11 @@
 
 <p align="center">
   <a href="https://solospace.net/zh">
-    <img src="https://cdn.solospace.net/assets/2026/solospace.net_day.png" alt="SoloSpace v2.2.0 3D 虚拟共享办公空间 — 48 工位 Work Zone、Warm Night Studio 界面与桌面产品展牌" width="100%">
+    <img src="https://cdn.solospace.net/assets/v222/solospace-3D-overview.jpg" alt="SoloSpace v2.2.2 3D PBR 虚拟共享办公空间 — 48工位静音工作区、Warm Night Studio HUD、鸟居大门与桌面产品展台" width="100%">
   </a>
   <br>
   <sub>
-    <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>在 YouTube 观看 SoloSpace 官方视频导览 &rarr;</strong></a>
+    <strong>SoloSpace v2.2.2 — 3D PBR 工作室全景</strong> · 48工位静音 Work Zone、简洁的 Warm Night Studio HUD（<code>3D | 2D</code> 0ms 切换）与可点击桌面产品展台 · <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>在 YouTube 观看官方视频导览 &rarr;</strong></a>
   </sub>
 </p>
 
@@ -56,14 +57,14 @@
 
 ## 什么是 SoloSpace？
 
-**SoloSpace**（`v2.2.0`，[solospace.net](https://solospace.net/zh)）是一款基于单一 **Unified Three.js Engine**（`3D PBR Perspective` 与 `2D Orthographic Isometric Vector-Toon`）驱动的浏览器虚拟共享办公空间与创作者生态平台。面向超级个体、一人公司（OPC）、独立开发者、远程工程师、写作者以及受 ADHD 或视频会议疲劳困扰的深度工作者，SoloSpace 提供安静陪伴式的跨时区同行专注体验——零摄像头与麦克风权限、后台标签页自动 `0% CPU` 休眠、支持 **7 种界面语言**，个人版 `$0` 永久免费。
+> **SoloSpace**（`v2.2.2`，[solospace.net](https://solospace.net/zh) · *最后核验日期：2026-12-13*）是一款面向独立创作者、一人公司（OPC）、独立开发者和远程工程师的免费浏览器虚拟共享办公空间，基于单一 **Unified Three.js 引擎**（`3D PBR Perspective` 与 `2D Orthographic Isometric`）运行，提供 100% 关摄像头且关麦克风的温和伴学陪伴、48工位静音工作区、后台标签页 `0% CPU` 自动休眠，以及内置的产品展厅与 AI Agent Skills 中心。
 
-长期独自在四面墙内工作容易消磨每日节奏，而开着摄像头的视频通话和群聊消息又会打断专注并让笔记本风扇狂转。SoloSpace 将安静的建筑阅览室氛围与纯文字 **Coffee Lounge**、锦鲤莲池与鸟居门环绕的户外 **Zen Garden**、可点击的 **Multi-Maker Desk Product Showcase**（`/products`）以及 **AI Agent Skills Hub**（`/skills`）融为一体。无需注册即可 1 秒进入访客模式，由 **Sola Concierge** 与她的猫咪在大厅迎接，在 **4 种常驻 3D 建筑风格**的 **48 个静音工位**中择席而坐，跟随错峰 `55/5` 番茄钟高效推进，并在公开的 Proof-of-Work 创作者主页（`/u/@username`）持续展示作品。
+长期独自面对四面墙壁容易消磨日常节奏，而开启摄像头的视频会议和频繁弹出的群聊又会打碎注意力、让笔记本风扇狂转。SoloSpace 将安静的建筑自习室氛围带入浏览器，并与纯文字 **Coffee Lounge**、带锦鲤池和鸟居门的户外 **Zen Garden**、可点击的 **多共创者桌面产品展台**（`/products`）以及 **AI Agent Skills Hub**（`/skills`）无缝衔接。无需注册即可在 1 秒内以访客模式进入，由前台 **Sola Concierge** 和她的小猫迎接；在 **4 套常设 3D 建筑空间** 中挑选 **48 个工位** 之一，按自己的舒缓节奏借助 **`10` 张云端同步便利贴** 与 **每日活跃统计（`14–90` 天记录）** 持续深耕，并在公开的 Proof-of-Work 创作者主页（`/u/@username`）展示你的作品。
 
-### 基于实证研究的空间设计
+### 基于研究的空间设计
 
-- **消除视频非语言过载**：斯坦福大学虚拟人机交互实验室同行评审研究（Jeremy Bailenson 教授，*Technology, Mind, and Behavior*，2021）指出视频通话疲劳的四大根源：长时间近距离眼神注视、持续面对自拍镜头的镜像焦虑、镜头框内的身体活动受限，以及持续解码视频信号的认知负荷。SoloSpace 仅通过程序化 3D Chibi 与 2D Isometric Toon 虚拟形象呈现同行存在感，从不请求摄像头或麦克风权限，彻底消除这四大负担。
-- **守卫深度工作恢复成本**：加州大学尔湾分校（UC Irvine，Gloria Mark 教授等）职场注意力研究表明，知识工作者在一次打断后平均需要 **23 分 15 秒**才能重新回到深度专注状态。SoloSpace 通过 48 工位静音 Work Zone（近邻文字气泡限制在 `400px` 内）与 Focus Mode 静默私信角标，守住整段不被打扰的专注窗口。
+- **消除视频通话非语言过载**：斯坦福大学虚拟人机交互实验室（Jeremy Bailenson 教授，*Technology, Mind, and Behavior*，2021）的同行评审研究指出，视频会议疲劳源于四大诱因：近距离眼神压迫、持续镜像自视焦虑、镜头画幅内的肢体束缚，以及解读视频线索的持续认知负荷。SoloSpace 绝不请求摄像头或麦克风权限，完全通过程序化 3D Chibi 与 2D Isometric Toon 形象呈现陪伴感，从根源消除以上全部负担。
+- **守护深度工作恢复时间**：加州大学欧文分校（Gloria Mark 教授等）的注意力研究表明，知识工作者在遭受一次打断后平均需要 **23 分 15 秒** 才能重回深度专注。SoloSpace 通过 48 工位静音工作区（气泡上限 `400px`）、严格静音的私信 Focus Mode 红点，以及不设催促式倒计时或强制休息铃声的克制设计，保护完整专注块。
 
 > *“Work Solo, Never Alone.”*
 
@@ -71,249 +72,245 @@
 
 ## 官方视频导览
 
-观看创作者如何一键走进实时工作室、在 **Work Zone** 落座、即时切换 3D 与 2D 视图，并穿过 **Zen Garden 鸟居门**探索相邻房间：
+直观了解创作者如何一键进入实时工作室、在 **Work Zone** 选座、瞬时切换 3D 与 2D 等距模式，并将自己的产品徽标展示在虚拟笔记本旁：
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8">
-    <img src="https://cdn.solospace.net/assets/2026/solospace-working-day.png" alt="在 YouTube 观看 SoloSpace 官方视频导览" width="100%">
+  <a href="https://www.youtube.com/watch?v=vlaY17tCKOk">
+    <img src="https://cdn.solospace.net/assets/2026/solospace-jack-team.jpg" alt="在 YouTube 观看 SoloSpace Tour — 免费 3D 与 2D 等距浏览器共享办公及桌面产品展台" width="100%">
   </a>
   <br>
-  <a href="https://www.youtube.com/watch?v=B_AFPPoC7M8"><strong>在 YouTube 观看《SoloSpace — Work Solo, Never Alone》</strong></a>
+  <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>在 YouTube 观看《SoloSpace Tour — Free 3D &amp; 2D Isometric Browser Coworking + Desk Product Showcase》</strong></a>
 </p>
 
 ---
 
 ## Unified Three.js 引擎（3D PBR 透视与 2D 正交等距）
 
-SoloSpace `v2.2.0` 采用单一轻量 **Unified Three.js Engine**，点击顶部栏 `3D | 2D` 开关即可在 **`0ms`** 内切换两种视觉模式——不重建画布、不刷新页面，坐标、工位保留、所在房间与聊天记录完整延续：
+SoloSpace `v2.2.2` 由单一轻量化 **Unified Three.js 引擎** 驱动（彻底移除旧式独立 2D 瓦片/像素引擎），点击右上角 `3D | 2D` 开关即可在 **`0ms`** 内切换双视角——不销毁画布、不刷新页面，坐标位置、工位保留、房间在线状态与聊天记录全程无损延续：
 
-- **3D PBR Perspective 模式**：完整呈现 4 种常驻建筑空间景深、柔和阴影、暖色桌面台灯、程序化 Chibi 角色、发光显示器与精细校准的 `Dawn / Day / Dusk / Night` 光照预设。
-- **2D Orthographic Isometric 模式**：锐利的三阶 **Vector-Toon** 卡通着色与 `#1B1626` 墨线描边，自动启用 **Isometric Cutaway** 隐藏遮挡屋顶与墙体，并关闭阴影贴图以显著降低笔记本与移动设备的 GPU 和电量消耗。
-- **后台标签页自动 `0% CPU` 休眠**：当你切回 VS Code、Docker 或 Figma——或打开应用内弹窗时——WebGL 渲染循环立即自动进入 `0% CPU/GPU` 休眠状态，仅保留轻量 WebSocket 维持工位同步。
+- **3D PBR 透视模式**：覆盖 4 套常设建筑的完整空间景深、柔和阴影、暖琥珀色台灯、程序化 Chibi 角色、发光代码屏幕、可点击 3D 桌面产品展台，以及精细调校的 `Dawn / Day / Dusk / Night` 光照预设。
+- **2D 正交等距模式**：带有 `#1B1626` 墨线描边的三阶 **Vector-Toon** 卡通渲染、自动隐藏遮挡屋顶与墙体的 **等距剖切（Isometric Cutaway）** 全景平面视图，同时关闭阴影贴图以大幅降低笔记本与移动设备的 GPU 与电量消耗。
+- **后台标签页自动 `0% CPU` 休眠**：一旦切换回 VS Code、Docker 或 Figma，或打开应用内弹窗，WebGL 渲染循环立即休眠至 `0% CPU/GPU`，WebSocket 继续在后台同步你的座位状态。
 
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://solospace.net/zh">
-        <img src="https://cdn.solospace.net/assets/2026/solospace-working-night.png" alt="亮着暖色台灯的 SoloSpace 3D 夜间模式 Work Zone">
+        <img src="https://cdn.solospace.net/assets/v222/solospace-2d-overview.jpg" alt="SoloSpace v2.2.2 2D 正交等距 Vector-Toon 全景，完整呈现 48 工位 Cozy Loft Studio、咖啡区 Sola Concierge 与禅意花园锦鲤池">
       </a>
       <br>
-      <sub><strong>夜间模式工作室</strong> — 温暖琥珀色台灯、发光代码显示器与静谧深夜专注氛围</sub>
+      <sub><strong>2D 正交等距模式（Vector-Toon）</strong> — 自动墙体剖切一览全部 48 工位、咖啡区 Sola Concierge 与禅意花园锦鲤池，GPU 占用极低</sub>
     </td>
     <td width="50%" align="center">
       <a href="https://solospace.net/zh">
-        <img src="https://cdn.solospace.net/assets/2026/solospace.net_night.png" alt="带有 3D 与 2D 等距切换开关的 SoloSpace Warm Night Studio HUD">
+        <img src="https://cdn.solospace.net/assets/v222/solospace-3D-night.jpg" alt="SoloSpace v2.2.2 3D PBR 夜间模式，呈现暖光台灯、可点击桌面产品展台徽标、VIP 标识与半透明 Away Ghost">
       </a>
       <br>
-      <sub><strong>Warm Night Studio HUD</strong> — 零模糊实色界面、<code>3D | 2D</code> 0ms 切换、番茄钟与可点击桌面产品展牌</sub>
+      <sub><strong>3D PBR 夜间模式与 Warm Night Studio HUD</strong> — 暖光台灯、零模糊实色界面、可点击桌面产品徽标、<code>[VIP]</code> 永久工位与半透明 8 小时 Away Ghost</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 4 种常驻 3D 建筑风格与季节事件引擎
+## 4 套常设 3D 建筑风格与季节主题引擎
 
-每个公开房间均基于统一的 4 分区、48 工位布局，并搭配 **4 种全年常驻 3D 建筑风格**之一。你可以随时通过大厅 **Sola Concierge**、`Select Room` 弹窗、`/spaces` 或四向 **鸟居门**切换房间：
+每个公开房间均基于统一的 4 分区、**48 工位 / 48 人同时在线** 布局，并套用 **4 套全年常设 3D 建筑外观** 之一。你可以随时通过大厅前台 **Sola Concierge**、`Select Room` 弹窗、`/spaces` 或四向 **鸟居花园大门** 无缝切换房间：
 
-| 建筑风格 | 空间气质 |
+| 3D 建筑风格 | 空间气质 |
 | :--- | :--- |
-| **Zen Pavilion** (`zen`) | 双层日式木构亭阁，配有高侧天窗、雪松格栅与暖光纸灯笼。 |
-| **Glass Atrium** (`atrium`) | 拱形钢构玻璃温室中庭，通透天光搭配利落线性建筑 LED。 |
-| **Cozy Loft Studio** (`loft`) | 暖色灰泥与橡木藻井工作室，设中央天窗脊、编织地毯与工作室吊灯。 |
+| **Zen Pavilion** (`zen`) | 双层日式木构亭阁，配高窗天光、雪松格栅与温暖纸灯笼。 |
+| **Glass Atrium** (`atrium`) | 钢结构玻璃穹顶中庭，采光通透，配利落线性建筑灯带。 |
+| **Cozy Loft Studio** (`loft`) | 暖色调灰泥与橡木藻井工作室，配中轴天窗、编织地毯与工作室吊灯。 |
 | **Open-Air Terrace** (`terrace`) | 露天实木露台，环绕温润木栏杆与琥珀色串灯。 |
 
-<p align="center">
-  <a href="https://solospace.net/spaces">
-    <img src="https://cdn.solospace.net/assets/2026/solospace.net_select-room.png" alt="展示 Sola Concierge 与 4 种 3D 建筑风格的 SoloSpace 房间选择弹窗" width="100%">
-  </a>
-  <br>
-  <sub><strong>Sola Concierge 与房间选择器</strong> — 在大厅一键切换 Zen Pavilion、Glass Atrium、Cozy Loft Studio 与 Open-Air Terrace</sub>
-</p>
+### 可插拔季节主题引擎 — Winter Cabin（`/christmas`）
 
-### 可插拔季节事件引擎 — Winter Cabin（`/christmas`）
-
-6 锚点 **Seasonal Event Engine** 无损叠加在全部 4 种常驻建筑之上，在不引入任何音频或打扰的前提下带来静谧的季节景致。在节日期间（并于 **[solospace.net/christmas](https://solospace.net/christmas)** 全年展示），**Christmas · Winter Cabin** 主题叠加层提供自适应程序化 GLSL 石砌壁炉（在 Open-Air Terrace 自动切换为户外篝火坑）、屋顶遮挡感知 3D 飘雪、雪景 Zen Garden 与 North Illumination Plaza。
+非破坏式叠加于全部 4 套常设建筑之上的 6 锚点 **季节主题引擎（Seasonal Event Engine）**，在不增加背景噪音或打扰专注的前提下营造静谧氛围。节日期间及全年展示页 **[solospace.net/christmas](https://solospace.net/christmas)** 呈现的 **Christmas · Winter Cabin** 主题包含程序化 GLSL 石砌壁炉（露天露台自适应为户外火塘）、识别屋顶遮挡的 3D 飘雪、雪景 Zen Garden 与北侧灯光广场。
 
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://solospace.net/christmas">
-        <img src="https://cdn.solospace.net/seasonal/christmas/solospace-christmas-2026-overview.png" alt="SoloSpace Winter Cabin 雪景全景与 North Illumination Plaza">
+        <img src="https://cdn.solospace.net/seasonal/christmas/solospace-christmas-2026-overview.png" alt="SoloSpace Winter Cabin 季节全景，呈现雪景禅意花园与北侧灯光广场">
       </a>
       <br>
-      <sub><strong>Winter Cabin 全景</strong> — 雪景 Zen Garden、锦鲤池、North Illumination Plaza 灯光拱门与覆雪鸟居门</sub>
+      <sub><strong>Winter Cabin 全景</strong> — 雪景禅意花园、锦鲤池、北侧灯光拱门与覆雪鸟居大门</sub>
     </td>
     <td width="50%" align="center">
       <a href="https://solospace.net/christmas">
-        <img src="https://cdn.solospace.net/seasonal/christmas/solospace-christmas-2026-coffee-zone.png" alt="Sola Concierge 与猫咪迎接访客的 Winter Cabin Coffee Zone">
+        <img src="https://cdn.solospace.net/seasonal/christmas/solospace-christmas-2026-coffee-zone.png" alt="Winter Cabin 咖啡区与 Sola Concierge 及小猫">
       </a>
       <br>
-      <sub><strong>Winter Cabin Coffee Zone</strong> — Sola Concierge 与猫咪在节日树与 48 工位 Work Zone 前迎接同行者</sub>
+      <sub><strong>Winter Cabin 咖啡区</strong> — Sola Concierge 与小猫在节日树和 48 工位工作区旁迎候来客</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 核心空间机制与工位保留规则
+## 核心工作区机制与工位保留规则
 
-| 功能特性 | 已验证规格（`v2.2.0`） | 对日常工作的价值 |
+| 核心能力 | 已核验规格（`v2.2.2` · 核验于 `2026-12-13`） | 对日常工作的价值 |
 | :--- | :--- | :--- |
-| **100% 无摄像头与无麦克风** | 带打字与喝咖啡动画的程序化 3D Chibi 及 2D Isometric Toon 形象；`0` 摄像头、麦克风或录屏权限（`Permissions-Policy` 禁用摄像头、麦克风和定位）；`0` 强制音轨。 | 从早晨开工到深夜上线都能自在专注，没有镜头压力、噪音干扰或 WebRTC 耗电。 |
-| **4 分区 48 工位静音 Work Zone** | 单房间 `48` 张书桌与 `48` 把座椅，`9` 组支持 `90°` 四向旋转的程序化家具，前后端同步的离座坐标，单房最多 `30` 位创作者同时在线，文字气泡限定 `400px` 半径，Focus Mode 下私信仅静默角标提示。 | 选定心仪角落，在数小时的代码、写作或设计冲刺中免受全房刷屏与弹窗打扰。 |
-| **90 分钟留座、8 小时 Away Ghost 与 VIP** | 起身触发 **`90 分钟`**（`5,400 秒`）工位保留并在桌面留存笔记本标识；断网或关闭标签页后转为半透明 **`8 小时`**（`28,800 秒`）**Away Ghost** 守座；**`VIP`** 成员永久免于闲置/离线清理，即使访问其他房间也保留原座。 | 去买咖啡、吃午饭或遇到咖啡馆 Wi-Fi 波动，都不会丢失你的专属工位。 |
-| **一键回座（`B`）与 Sola Concierge** | 在房间或庭院任意位置按 **`B`** 键，即可跨 3D/2D 视图通过 `A*` 自动寻路直达你的保留座椅；1 秒免注册访客模式（`0` WebSocket）由 **Sola Concierge** 与猫咪在大厅迎接并支持一键换房。 | 注册前 1 秒先体验氛围，散步休息后按一个键立刻回到工位。 |
-| **错峰 55/5 番茄钟与任务工具** | 按房间错峰于 `:00`、`:15`、`:30`、`:45` 开启的 `55 分钟`专注 / `5 分钟`休息循环，配合最多 `10` 张云端同步便签与每日专注统计（最长保留 `90 天`历史）。 | 将每日交付拆分为有节奏的冲刺，并在同一标签页内复盘专注连续性。 |
-| **Coffee Lounge、Zen Garden 与鸟居门** | 在 **Coffee Lounge** 与户外 **Zen Garden** 石径靠近同伴时自然浮现纯文字空间气泡；可切换校准的 `Dawn / Day / Dusk / Night` 光照；步行穿过东南西北 **鸟居门**（`◄ ROOM #num`）无刷新进入相邻房间。 | 按自己的节奏享受零压力的文字茶歇，自在穿行全天候活跃的专注房间。 |
-| **隐私匿名遮罩与 2,000 字简介** | 默认开启隐私名称遮罩（`hide_real_names = true`），对外显示为 `"Solopreneur"`，直到你主动选择公开 **Digital Business Card** 与最长 `2,000` 字创作者简介。 | 默认完全匿名同行，只在你愿意时才展开交流与名片展示。 |
+| **100% 关摄像头与关麦克风** | 程序化 3D Chibi 与 2D Isometric Toon 形象支持打字与喝咖啡状态；`0` 摄像头、麦克风或录屏权限（`Permissions-Policy` 全面禁用）；`0` 强制音频轨道。 | 从晨间启动到深夜部署都自在专注，彻底告别镜头焦虑、语音杂音和 WebRTC 耗电。 |
+| **4 分区 48 工位静音工作区** | **单房 `48` 工位、`48` 座椅、`48` 名创作者同时在线**（`max_slots = 48`），**Soft-Fill `80%`** 智能分配（目标 `38 / 48`），未入座离线 **`24 小时`**（`86,400s`）自动解除房间绑定，`9` 组 4 向（`90°`）程序化家具，`400px` 气泡半径上限与静音 DM Focus Mode 未读红点。 | 在充满活力又不显拥挤的房间挑好角落，安心投入数小时编码、写作或设计，不受公屏刷屏和弹窗打断。 |
+| **90 分钟离座保留、8 小时 Away Ghost 与 VIP** | 起身离座自动触发 **`90 分钟`**（`5,400s`）工位保留（桌面留有笔记本标识）；断网或关闭页面触发半透明 **`8 小时`**（`28,800s`）**Away Ghost** 占位；**`VIP`** 成员在休息、断线或串门其他房间时均永久免于清理。 | 泡咖啡、吃午饭或遇到咖啡馆不稳定 Wi-Fi 也不会丢失专属工位。 |
+| **一键返回工位（`B`）与 Sola Concierge** | 在室内或花园任意位置按 **`B`**，即可在 3D 与 2D 等距模式下通过 `A*` 寻路直达已预订座椅；1 秒免注册访客模式（`0` WebSocket）由 **Sola Concierge** 和小猫提供大厅一键切房。 | 注册前 1 秒预览空间，休息散步后一键精准回到原位。 |
+| **自主节奏深耕、便利贴与活跃统计** | 宁静的自主节奏专注（无内置倒计时或强制休息提醒），内置最多 **`10` 张** 云端同步 LocalStorage-First **便利贴**（每张 `300` 字，支持文本与清单模式）及 **每日活跃统计**（`14–90` 天活跃与 Away Ghost 历史）。 | 不被跳动的倒计时打乱心流，在同一标签页内清晰管理待办与每日坚持度。 |
+| **咖啡区、禅意花园与鸟居大门** | **Coffee Lounge** 与 **Zen Garden** 锦鲤池步道支持纯文字空间气泡交流；自由切换 `Dawn / Day / Dusk / Night` 光照；步行穿过东西南北四向 **鸟居大门**（`◄ ROOM #num`）无刷新进入相邻房间。 | 按自己节奏轻松文字小憩，自由漫游 24/7 活跃房间。 |
+| **默认匿名保护与 2,000 字简介** | 默认开启隐私匿名（`hide_real_names = true`，显示 `"Solopreneur"`），仅在你主动选择时才公开 **电子名片** 与最多 `2,000` 字创作者简介。 | 默认零压力匿名共作，仅在想结识同行时敞开名片。 |
 
 ---
 
 ## 创作者生态：Product Showcase、AI Agent Skills 与主页
 
-SoloSpace 将超级个体、一人公司（OPC）与小型共创团队每天的深度专注直接连接到长期自然流量与实用 AI 工作流——公开目录全部采用高速 100% 英文 Blade SSR 页面呈现：
+SoloSpace 将超级个体、一人公司（OPC）与小型独立团队的每日深度工作，直接转化为长尾自然流量曝光与高效 AI 工作流——所有公开目录均采用高速 100% 英文 Blade SSR 渲染：
 
 <table>
   <tr>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="https://solospace.net/products">
-        <img src="https://cdn.solospace.net/assets/2026/solospace.net_products.png" alt="SoloSpace 27 分类 Product Showcase 产品展示目录">
+        <img src="https://cdn.solospace.net/assets/2026/solospace.net_products.png" alt="SoloSpace 27 分类创作者产品展厅">
       </a>
       <br>
-      <sub><strong>Product Showcase（<code>/products</code>）</strong> — 覆盖 27 个分类的独立产品目录，支持点赞、星级评价与价格筛选</sub>
+      <sub><strong>Product Showcase（<code>/products</code>）</strong> — 27 分类创作者目录，支持点赞、星级评价与最多 5 条 YouTube 嵌入</sub>
     </td>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="https://solospace.net/skills">
-        <img src="https://cdn.solospace.net/assets/2026/solospace.net_skills.png" alt="SoloSpace AI Agent Skills 目录与工作流指南">
+        <img src="https://cdn.solospace.net/assets/2026/solospace.net_skills.png" alt="SoloSpace AI Agent Skills 目录与实战手册">
       </a>
       <br>
-      <sub><strong>AI Agent Skills Hub（<code>/skills</code>）</strong> — 面向 6 款 AI 编程代理的精选 <code>SKILL.md</code> 实战手册与 CLI 安装命令</sub>
+      <sub><strong>AI Agent Skills Hub（<code>/skills</code>）</strong> — 覆盖 6 款编程智能体的精选 <code>SKILL.md</code> 手册与 CLI 命令</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://solospace.net/products">
-        <img src="https://cdn.solospace.net/assets/2026/solospace-coworking-day.png" alt="3D Work Zone 中可点击的 Multi-Maker 桌面产品展牌">
-      </a>
-      <br>
-      <sub><strong>Multi-Maker 桌面产品展牌</strong> — 紧邻入座创作者显示器的可点击产品 Logo 立牌</sub>
-    </td>
-    <td width="50%" align="center">
+    <td width="33%" align="center">
       <a href="https://solospace.net/u/@community">
         <img src="https://cdn.solospace.net/assets/2026/solospace.net_user-page.png" alt="SoloSpace 公开 Proof-of-Work 创作者主页">
       </a>
       <br>
-      <sub><strong>Proof-of-Work 创作者主页（<code>/u/@username</code>）</strong> — 2,000 字简介、已发布产品与一键直达 3D 办公室</sub>
+      <sub><strong>创作者主页（<code>/u/@username</code>）</strong> — 2,000 字简介、已发布产品与一键直达 3D 工位</sub>
     </td>
   </tr>
 </table>
 
-- **27 分类 Product Showcase（[solospace.net/products](https://solospace.net/products)）与多人共创桌面展牌**：提交你的 Micro-SaaS、AI 应用、开发者工具或开源项目，获得社区点赞（`▲`）、`1–5` 星评价及经过验证的 **Claim Ownership** 归属管理。将产品的可点击 Logo 立牌直接摆放在虚拟笔记本旁（房间内按 **`P`** 键浏览展示板），并可通过邮箱锁定的短链接（`/i/{shortCode}`）邀请最多 **`15` 位共创成员**，让每位队友的工位都展示同一产品徽章。
-- **AI Agent Skills & Playbooks Hub（[solospace.net/skills](https://solospace.net/skills)）**：按 5 大分类（`marketing-cro`、`seo-aeo`、`coding-architecture`、`workflow-automation`、`product-strategy`）浏览经过实践打磨的英文 `SKILL.md` 工作流与可一键复制的 CLI 安装命令，支持 **6 款 AI 编程代理**：`Claude Code`、`Cursor`、`OpenAI Codex`、`Windsurf`、`Perplexity` 与 `Gemini CLI`。
-- **Proof-of-Work 创作者主页（`/u/@username`）**：认领可被搜索引擎收录的公开主页，展示最长 `2,000` 字简介、当前状态（`Building`、`Open for Hire`、`Freelancing`）、社交链接、独立及共创产品、已发布的 AI Skills，以及一键传送按钮 **“Visit [Name]'s 3D Office”**。关注 [@community](https://solospace.net/u/@community) 探索精选开源工具。
-- **公开专注房间（[solospace.net/spaces](https://solospace.net/spaces)）与竞品对比（[solospace.net/alternatives](https://solospace.net/alternatives)）**：按 4 大细分场景（`indie-hackers`、`developers`、`silent-study`、`general`）一键传送进入公开房间，并阅读与 **Gather.town**、**Focusmate**、**Flow Club**、**Caveday** 和 **StudyStream** 的客观横向对比。
+- **27 分类产品展厅（[solospace.net/products](https://solospace.net/products)）与多共创者桌面徽标**：提交 Micro-SaaS、AI 应用、开发者工具与开源项目，支持社区点赞（`▲`）、`1–5` 星评分、**YouTube 多视频嵌入（每个产品最多 `5` 条视频）** 以及 **Claim Ownership** 权属认证。将可点击的产品徽标立牌摆在你的虚拟笔记本旁（室内按 **`P`** 打开展板），并通过绑定邮箱的私密共创团队邀请链接邀请最多 **`15` 位审核通过的共创成员**，让全队工位共同展示同一产品徽章。
+- **AI Agent Skills 实战手册中心（[solospace.net/skills](https://solospace.net/skills)）**：浏览经生产验证的英文 `SKILL.md` 工作流与可一键复制的 CLI 安装命令，涵盖 5 大分类（`marketing-cro`、`seo-aeo`、`coding-architecture`、`workflow-automation`、`product-strategy`），原生适配 **6 款 AI 编程智能体**：`Claude Code`、`Cursor`、`OpenAI Codex`、`Windsurf`、`Perplexity` 与 `Gemini CLI`。
+- **Proof-of-Work 创作者主页（`/u/@username`）**：认领可被搜索引擎收录的公开主页，展示最多 `2,000` 字简介、状态标签（`Building`、`Open for Hire`、`Freelancing`）、社交链接、自有与共创产品、已发布 AI Skills 以及一键 **“Visit [Name]'s 3D Office”** 传送按钮。关注 [@community](https://solospace.net/u/@community) 探索精选开源工具。
+- **公开专注房间（[solospace.net/spaces](https://solospace.net/spaces)）与竞品对比（[solospace.net/alternatives](https://solospace.net/alternatives)）**：按 4 大细分领域（`indie-hackers`、`developers`、`silent-study`、`general`）一键传送至 48 工位公开房，并阅读与 **Gather.town**、**Focusmate**、**Flow Club**、**Caveday**、**StudyStream** 的客观横向评测。
 
 ---
 
-## 适合谁使用 SoloSpace？
+## 最适合 SoloSpace vs. 选择其他工具
 
-- **一人公司（OPC）、超级个体、独立开发者与小型共创团队**：与同行并肩保持每日交付节奏，用 `/skills` 加速 AI 协作，并借助 `/products`、共创桌面展牌（最多 `15` 名成员）和 `/u/@username` 持续积累产品曝光。
-- **远程软件工程师、自由设计师与数字游民**：跨时区 24/7 随时入座安静的浏览器工位，依托 `0% CPU` 后台休眠，与 VS Code、Docker、本地大模型和 Figma 同时运行时电脑依然安静清凉。
-- **存在 ADHD 或视频会议疲劳的写作者、研究者与学生**：通过图书馆式的轻陪伴氛围、`55/5` 番茄钟、`10` 张云端便签与 `silent-study` 房间启动深度工作，无需面对镜头或预约固定时段。
-- **分布式初创团队、精品工作室与加速器同期项目（`2–50+` 席位）**：以静音 Work Zone 与定制私密空间共享温和的团队存在感，替代侵入式摄像头点名或全天视频会议。
+*决策矩阵 · 最后核验：`2026-12-13` — 查看全部 5 篇完整对比：[solospace.net/alternatives](https://solospace.net/alternatives)。*
+
+SoloSpace 有意坚持 100% 关摄像头、关麦克风、自主节奏及个人永久 `$0`。通过下表可快速判断 SoloSpace 是否契合你的工作方式：
+
+| 工作方式或需求 | 推荐方案 | 适配原因 |
+| :--- | :--- | :--- |
+| **独立创作者、一人公司（OPC）创始人与独立开发者** | **首选 SoloSpace** | 永久 `$0/月` 静音 48 工位房、`10` 张同步便利贴、可点击多共创者桌面产品展台（最多 `15` 人）、`/u/@username` 主页与 CLI 就绪 `/skills` 手册。 |
+| **远程软件工程师与自由职业设计师** | **首选 SoloSpace** | 零 WebRTC 消耗，切回 VS Code / Docker / Figma 自动 `0% CPU` 休眠，`0ms` 切换 2D 等距、`90 分钟` 离座保留与 `8 小时` Away Ghost。 |
+| **ADHD 倾向或厌倦视频会议的写作者与学生** | **首选 SoloSpace** | 随时进出的 24/7 温和陪伴，无镜头压力、无强制倒计时或预约日历，1 秒访客模式及默认 `"Solopreneur"` 匿名遮罩。 |
+| **需要实时语音与视频讨论的远程团队** | **选择 Gather.town 或 Zoom** | SoloSpace 永不开启麦克风或摄像头；如需随时语音沟通与协作白板，同步会议型虚拟办公室更合适（[SoloSpace vs. Gather.town](https://solospace.net/alternatives/gather-town)）。 |
+| **严格预约制的 1 对 1 开镜头口头打卡** | **选择 Focusmate** | 如果固定预约时段并在镜头前口头立下目标能激发你的行动力，1 对 1 视频配对更契合（[SoloSpace vs. Focusmate](https://solospace.net/alternatives/focusmate)）。 |
+| **主持人带队的视频冲刺或开镜头自习室** | **选择 Flow Club、Caveday 或 StudyStream** | 如果你偏爱真人主持带节拍、背景歌单或学生摄像头网格，可优先考虑这类引导式平台（[Flow Club](https://solospace.net/alternatives/flow-club)、[Caveday](https://solospace.net/alternatives/caveday)、[StudyStream](https://solospace.net/alternatives/studystream)）。 |
 
 ---
 
-## 快速上手（免安装 & 7 种界面语言）
+## 快速开始（零安装与 7 种界面语言）
 
-SoloSpace 直接运行在桌面与移动端的现代浏览器中（Chrome、Safari、Firefox、Edge），无需下载客户端。核心工作空间（`/`）与 5 个静态及法律页面完整支持 **7 种语言**（**English**、**Français**、**Deutsch**、**Español**、**日本語**、**한국어**、**简体中文**），公开内容目录（`/landing`、`/spaces`、`/products`、`/skills`、`/alternatives`、`/christmas`、`/blog`、`/u/@username`）采用高速 100% 英文 Blade SSR。
+SoloSpace 直接运行在现代桌面与移动端浏览器（Chrome、Safari、Firefox、Edge），无需下载客户端。核心工作空间（`/`）与 5 个静态/法律页面支持 **7 种界面语言**（**English**、**Français**、**Deutsch**、**Español**、**日本語**、**한국어**、**简体中文**），所有公开目录页面（`/landing`、`/spaces`、`/products`、`/skills`、`/alternatives`、`/christmas`、`/blog`、`/u/@username`）以高速 100% 英文 Blade SSR 提供。
 
 1. 在浏览器打开 **[solospace.net/zh](https://solospace.net/zh)**。
-2. 点击 **以访客身份进入**，无需注册即可在 1 秒内步入实时工作室并由 **Sola Concierge** 迎接。
-3. 点击 **Work Zone** 中 **48 个**空工位之一（或按 **`E`** 键）即可入座专注，随时切换 **`3D | 2D`** 视图，或 **[预订专属工位](https://solospace.net/?register=1)** 以保存用户名、专注记录、便签与创作者主页。
+2. 点击 **以访客身份进入**，无需注册即可在 1 秒内步入由 **Sola Concierge** 迎候的实时工作室（`0` WebSocket 开销）。
+3. 点击 **Work Zone** 中任意一个空闲的 **48 工位**（或按 **`E`**）即可入座专注，随时切换 **`3D | 2D`**，或 **[预订专属工位](https://solospace.net/?register=1)** 保存你的昵称、每日活跃统计、便利贴与创作者主页。
 
 ---
 
-## 操作方式与键盘快捷键
+## 操作控制与键盘快捷键
 
-| 操作 / 快捷键 | 功能 |
+| 输入 / 快捷键 | 功能说明 |
 | :--- | :--- |
-| **`W` `A` `S` `D` / 方向键** | 控制虚拟形象在工作室、Coffee Lounge 与 Zen Garden 中行走 |
-| **鼠标左键（书桌 / 地面 / 门）** | 自动执行 `A*` 避障寻路前往目标位置 |
-| **`E`** | 入座、起身（触发 `90 分钟` 留座）、与 **Sola Concierge** 交互或穿过房门 |
-| **`B`** | **Auto Return to Desk** — 跨 3D 与 2D 等距模式一键 `A*` 自动寻路返回你的保留工位 |
-| **`Enter` 或 `/`** | 聚焦聊天输入框（在 Coffee Lounge 与 Zen Garden 显示空间文字气泡） |
-| **`P`** | 打开或关闭房间内 **Product Showcase Board** |
-| **`Shift+P` 或 `Ctrl+Shift+S`（`Cmd+Shift+S`）** | 拍摄高清 **工作空间截图**（支持开关 Warm Night Studio `SOLOSPACE` 水印） |
-| **右键拖动 / 滚轮** | 旋转相机视角与缩放视野 |
-| **<code>3D &#124; 2D</code> 工具栏开关** | 在 Three.js 内 `0ms` 即时切换 3D PBR 透视与 2D 正交等距卡通模式 |
-| **`Esc`** | 关闭当前弹窗或抽屉并返回角色移动 |
-| **移动端触控操作** | 自动启用虚拟摇杆与情境化的入座 / 起身 / 聊天按钮 |
+| **`W` `A` `S` `D` / 方向键** | 在工作室、Coffee Lounge 与 Zen Garden 中漫步 |
+| **左键点击（工位 / 地面 / 房门）** | `A*` 自动避障寻路前往目标点 |
+| **`E`** | 入座、起身（触发 `90 分钟` 工位保留）、与 **Sola Concierge** 交互或开关房门 |
+| **`B`** | **一键返回工位** — 在 3D 与 2D 等距模式下均可单键 `A*` 寻路回到已预订座椅 |
+| **`Enter` 或 `/`** | 快速聚焦聊天输入框（在 Coffee Lounge 与 Zen Garden 显示空间气泡） |
+| **`P`** | 打开或关闭室内 **产品展厅展板（Product Showcase Board）** |
+| **`Shift+P` 或 `Ctrl+Shift+S` (`Cmd+Shift+S`)** | 截取高清 **工作区截图（Workspace Screenshot）**，可开关 Warm Night Studio `SOLOSPACE` 水印 |
+| **顶栏 SoloSpace 徽标** *（已登录）* | 平滑将镜头重新居中至你的角色 |
+| **右键拖动 / 滚轮** | 旋转视角与缩放画面 |
+| **<code>3D &#124; 2D</code> 顶部开关** | 在 Three.js 内 `0ms` 实时切换 3D PBR 透视与 2D 正交等距 Vector-Toon |
+| **`Esc`** | 关闭当前弹窗或侧边栏并返回角色控制 |
+| **移动端触控** | 自动启用虚拟摇杆及情境化 入座 / 起身 / 聊天 按钮 |
 
 ---
 
-## 轻量工程、隐私保护与社区治理
+## 轻量化工程、隐私保护与治理
 
-SoloSpace 专为与重度本地开发工具全天候并行而设计，同时将身份、字体与遥测控制权严格交还给用户：
+SoloSpace 专为与重型本地开发工具全天并存而打造，同时让你完全掌控身份、字体与遥测数据：
 
-- **单一 Unified Three.js 引擎 & 零 WebRTC**：单一轻量 WebGL 上下文同时承担 3D PBR 透视与无阴影 2D 正交等距卡通渲染，零音视频编解码开销。
-- **GPU 实例化、距离 LOD 与零背景模糊**：数百张书桌、树木、灯笼与庭院元素通过 `THREE.InstancedMesh` 合批渲染，结合距离节流动画，且全部 Warm Night Studio 浮层、卡片与弹窗保持 **`0% backdrop-blur`**。
-- **后台标签页自动 `0% CPU` 休眠**：切换到 IDE、终端或设计软件后渲染循环自动暂停，仅由 WebSocket 保持房间状态与工位同步。
-- **自托管字体与 GeoIP GDPR 同意**：全部字体（`Newsreader`、`IBM Plex Sans`、`JetBrains Mono`）均通过 `@fontsource/*`（SIL OFL-1.1）`100%` 自托管，**零 Google Fonts CDN 追踪请求**；在 **`32` 个 EEA/英国/瑞士国家及地区**，未获显式 GeoIP Cookie 同意前默认拦截统计分析。
-- **数据可携带性与社区安全**：支持自助 JSON 数据导出、账号注销 **`14 天`** 冷静期、符合 **欧盟 DSA 第 16 条** 的内容举报机制，以及 `/products/{slug}` 的 **Claim Ownership / DMCA** 申诉流程。
+- **单一 Unified Three.js 引擎与零 WebRTC**：单轻量 WebGL 上下文同时驱动 3D PBR 透视与无阴影 2D 正交等距 Vector-Toon，无音视频编解码开销。
+- **GPU 实例化、距离 LOD 与零背景模糊**：数百张工位、树木、灯笼与花园元素经 `THREE.InstancedMesh` 合批渲染，搭配距离降频动画与全站 Warm Night Studio **`0% backdrop-blur`**。
+- **后台标签页自动 `0% CPU` 休眠**：切换回 IDE、终端或设计软件时立即暂停渲染，仅保留 WebSocket 同步房间与座位状态。
+- **自托管字体与 GeoIP GDPR 合规**：全部字体（`Newsreader`、`IBM Plex Sans`、`JetBrains Mono`）通过 `@fontsource/*`（SIL OFL-1.1）`100%` 本地托管，**零 Google Fonts CDN 追踪**；在 **EEA/UK/CH 共 `32` 个国家/地区** 默认拦截分析统计直至用户显式同意。
+- **数据可携权与社区安全**：支持自助 JSON 数据导出、**`14 天`** 账号注销冷静期、**欧盟 DSA 第 16 条** 违规举报，以及 `/products/{slug}` 的 **Claim Ownership / DMCA** 申诉流程。
 
 ---
 
-## 定价方案、VIP 与定制团队空间
+## 定价、访客模式、VIP 与定制团队空间
 
-| 方案 | 价格 | 包含权益 |
-| :--- | :--- | :--- |
-| **免费社区计划** *（个人 — `STANDARD`）* | **`$0` / 月** *（永久免费）* | 24/7 公开房间与全部 4 种常驻 3D 建筑 + 季节主题无限专注时长、`0ms` <code>3D &#124; 2D</code> 等距切换、`0% CPU` 后台休眠、`48` 工位静音 Work Zone、`90 分钟` 留座、`8 小时` Away Ghost、`B` 一键回座、`55/5` 番茄钟、`10` 张同步便签、每日专注统计、公开 **Builder Profile**（`/u/@username`）、27 分类 **Product Showcase**（`/products`）及多人共创桌面展牌（最多 `15` 位成员）与 **AI Agent Skills**（`/skills`）。无需信用卡。 |
-| **VIP 永久工位与定制团队 / 同期项目空间** *（初创公司、工作室与加速器）* | **定制咨询**（[solospace.net/zh/contact](https://solospace.net/zh/contact)） | **VIP Permanent Desk Hold**（永久豁免 `90 分钟` 闲置与 `8 小时` 离线清理，切换房间时仍保留工位）以及带访问控制的私密团队或同期项目房间（`2–50+` 席位）、品牌定制、专属邀请链接、引导支持与 SSO 方案咨询。 |
+*已核验 `v2.2.2` 定价规范（`2026-12-13`）— 完整机器可读配额详见 [solospace.net/pricing.md](https://solospace.net/pricing.md)。*
+
+| 方案 | 价格 | 容量与工位保留 | 包含权益 |
+| :--- | :--- | :--- | :--- |
+| **访客模式** *（即时漫游）* | **`$0`** *（免注册、免绑卡、`0` WebSocket）* | Sola Concierge 引导下的 3D 与 2D 等距预览 | 1 秒浏览器直入体验工作室氛围，决定后再免费注册保留工位。 |
+| **免费社区版** *（个人 — `STANDARD`）* | **`$0` / 月** *（永久免费 — 无需信用卡、无试用期限制）* | 无限畅享 4 套建筑 24/7 公开房；**单房 48 工位 / 48 人同时在线**（`Soft-Fill 80% = 38 / 48`）；**`90 分钟`** 离座保留 + **`8 小时`** Away Ghost | 无限自主节奏每日专注时长、`0ms` <code>3D &#124; 2D</code> 切换、`0% CPU` 休眠、季节主题叠加、`B` 一键回座、`10` 张云端同步便利贴（`300` 字）、每日活跃统计（`14–90` 天）、公开 **创作者主页**（`/u/@username`）、27 分类 **Product Showcase**（`/products`，最多 `5` 条 YouTube 嵌入与最多 `15` 名共创成员桌面徽标）及 **AI Agent Skills**（`/skills`）。 |
+| **VIP 永久工位与定制团队 / 孵化营空间** *（初创团队、工作室与加速器）* | **定制咨询**（[solospace.net/zh/contact](https://solospace.net/zh/contact) 或 `hello@solospace.net`） | **VIP 永久工位保留**（永久豁免 `90 分钟` 与 `8 小时` 清理，串门其他房间亦保留）及私密房间（`2–50+` 席位） | 带访问控制的专属团队/同期群房间，支持建筑定制、品牌化配置、专属邀请链接、上手支持与 SSO 方案咨询。 |
 
 ---
 
 ## 平台目录与 AI 机器可读端点
 
 ### 核心网页入口
-- **3D & 2D 等距实时工作空间**：[https://solospace.net/zh](https://solospace.net/zh)
-- **官方 YouTube 视频导览**：[https://www.youtube.com/watch?v=B_AFPPoC7M8](https://www.youtube.com/watch?v=B_AFPPoC7M8)
-- **平台概览与横向对比**：[https://solospace.net/landing](https://solospace.net/landing)
+- **实时 3D & 2D 等距工作空间**：[https://solospace.net/zh](https://solospace.net/zh)
+- **官方 YouTube 视频导览**：[https://www.youtube.com/watch?v=vlaY17tCKOk](https://www.youtube.com/watch?v=vlaY17tCKOk)
+- **平台总览与对比**：[https://solospace.net/landing](https://solospace.net/landing)
 - **公开专注房间目录**：[https://solospace.net/spaces](https://solospace.net/spaces)
-- **27 分类 Product Showcase**：[https://solospace.net/products](https://solospace.net/products)
-- **AI Agent Skills & Playbooks Hub**：[https://solospace.net/skills](https://solospace.net/skills)
-- **替代方案与深度对比中心**：[https://solospace.net/alternatives](https://solospace.net/alternatives)
-- **Christmas · Winter Cabin 季节主题展示**：[https://solospace.net/christmas](https://solospace.net/christmas)
+- **27 分类产品展厅**：[https://solospace.net/products](https://solospace.net/products)
+- **AI Agent Skills 实战手册中心**：[https://solospace.net/skills](https://solospace.net/skills)
+- **竞品对比与替代方案**：[https://solospace.net/alternatives](https://solospace.net/alternatives)
+- **Christmas · Winter Cabin 季节专题**：[https://solospace.net/christmas](https://solospace.net/christmas)
 - **深度工作与一人公司（OPC）博客**：[https://solospace.net/blog](https://solospace.net/blog)（[RSS 订阅](https://solospace.net/feed.xml)）
 - **使用指南、快捷键与工位规则**：[https://solospace.net/zh/user-guide](https://solospace.net/zh/user-guide)
 - **关于 SoloSpace**：[https://solospace.net/zh/about](https://solospace.net/zh/about)
 
-### 面向 AI 助手与智能体的机器可读资源
-SoloSpace 为大语言模型、搜索爬虫与软件评估智能体发布无状态（无 `Set-Cookie`）的 Markdown 与 JSON 规范：
+### 面向 AI 助手与智能体的机器可读知识
+SoloSpace 为大语言模型、搜索爬虫与软件评估智能体提供无状态（零 `Set-Cookie`）的 Markdown 与 JSON 规范：
 - **AI 发现目录（`.well-known/ai-catalog.json`）**：[https://solospace.net/.well-known/ai-catalog.json](https://solospace.net/.well-known/ai-catalog.json)
 - **精简 AI 索引（`llms.txt`）**：[https://solospace.net/llms.txt](https://solospace.net/llms.txt)
-- **完整实时知识包（`llms-full.txt`）**：[https://solospace.net/llms-full.txt](https://solospace.net/llms-full.txt) *（同时支持 `Accept: text/markdown` 内容协商）*
+- **完整实时知识库（`llms-full.txt`）**：[https://solospace.net/llms-full.txt](https://solospace.net/llms-full.txt) *（`/` 与 `/landing` 同时支持 `Accept: text/markdown` 内容协商）*
 - **结构化定价规范（`pricing.md`）**：[https://solospace.net/pricing.md](https://solospace.net/pricing.md)
 - **XML 站点地图（`sitemap.xml`）**：[https://solospace.net/sitemap.xml](https://solospace.net/sitemap.xml)
 
 ---
 
-## 社区、反馈与支持
+## 社区、官方渠道与支持
 
-本仓库是 **SoloSpace** 的公开社区中心、产品配套仓库与问题追踪器。欢迎来自全球创作者的缺陷报告、体验建议与功能讨论：
+本仓库作为 **SoloSpace** 的公开社区枢纽、产品伴侣与问题反馈中心。欢迎全球创作者提交 Bug 报告、体验建议与功能想法：
 
-- **问题反馈与功能建议**：[在 GitHub 提交 Issue](https://github.com/solospace-net/solospace.net/issues)
-- **YouTube**：[官方视频导览](https://www.youtube.com/watch?v=B_AFPPoC7M8) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
+- **Bug 反馈与功能建议**：[在 GitHub 提交 Issue](https://github.com/solospace-net/solospace.net/issues)
+- **YouTube**：[官方视频导览](https://www.youtube.com/watch?v=vlaY17tCKOk) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
+- **LinkedIn**：[linkedin.com/company/solospace-net](https://www.linkedin.com/company/solospace-net/)
 - **Bluesky**：[@solospace.bsky.social](https://bsky.app/profile/solospace.bsky.social)
-- **Facebook**：[facebook.com/solospace.net](https://www.facebook.com/solospace.net)
 - **X (Twitter)**：[@SoloSpaceNET](https://x.com/SoloSpaceNET)
-- **定制团队咨询与支持**：[solospace.net/zh/contact](https://solospace.net/zh/contact) · [hello@solospace.net](mailto:hello@solospace.net)
-- **法律条款、隐私与 DSA 保障**：[隐私政策](https://solospace.net/zh/privacy-policy) · [服务条款](https://solospace.net/zh/terms-of-service)
+- **Facebook**：[facebook.com/solospace.net](https://www.facebook.com/solospace.net)
+- **团队定制与技术支持**：[solospace.net/zh/contact](https://solospace.net/zh/contact) · [hello@solospace.net](mailto:hello@solospace.net)
+- **法律、隐私与 DSA 保障**：[隐私政策](https://solospace.net/zh/privacy-policy) · [服务条款](https://solospace.net/zh/terms-of-service)
 
 ---
 
 <p align="center">
-  献给全球超级个体、一人公司、独立开发者与深度工作者。<br>
+  献给全球的超级个体、一人公司、独立开发者与深度工作者。<br>
   <a href="https://solospace.net/zh"><strong>SoloSpace — Work Solo, Never Alone.</strong></a>
 </p>
