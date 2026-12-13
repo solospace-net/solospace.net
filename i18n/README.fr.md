@@ -70,17 +70,36 @@ Travailler seul entre quatre murs finit par éroder la régularité quotidienne,
 
 ---
 
-## Visite vidéo officielle
+## Démos vidéo officielles & guides pas à pas
 
-Découvrez comment les créateurs entrent dans un studio en direct en un clic, réservent un bureau silencieux dans la **Work Zone**, basculent entre les modes 3D et 2D Isométrique et exposent leur produit directement à côté de leur ordinateur virtuel :
+Découvrez comment les créateurs entrent dans un studio en quelques secondes, réservent un bureau silencieux dans la **Work Zone**, basculent entre 3D et 2D Isométrique et affichent un logo produit cliquable partagé sur le bureau virtuel de chaque coéquipier :
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk">
-    <img src="https://cdn.solospace.net/assets/2026/solospace-jack-team.jpg" alt="Regarder la visite vidéo officielle SoloSpace Tour — Coworking 3D & 2D Isométrique et Desk Product Showcase sur YouTube" width="100%">
+    <img src="https://i.ytimg.com/vi/vlaY17tCKOk/maxresdefault.jpg" alt="Regarder la visite vidéo officielle SoloSpace Tour — Coworking 3D & 2D Isométrique et Desk Product Showcase sur YouTube" width="100%">
   </a>
   <br>
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>Regarder « SoloSpace Tour — Free 3D &amp; 2D Isometric Browser Coworking + Desk Product Showcase » sur YouTube</strong></a>
 </p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=ir4QoLaQ5ow">
+        <img src="https://i.ytimg.com/vi/ir4QoLaQ5ow/maxresdefault.jpg" alt="From Sign-In to Deep Work in 30 Seconds — Free 3D Browser Coworking (SoloSpace)">
+      </a>
+      <br>
+      <sub><a href="https://www.youtube.com/watch?v=ir4QoLaQ5ow"><strong>De la connexion au Deep Work en 30 secondes</strong></a> — Coworking 3D gratuit dans le navigateur (SoloSpace)</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=u2EC3APio3U">
+        <img src="https://i.ytimg.com/vi/u2EC3APio3U/maxresdefault.jpg" alt="Put Your Product Logo on Every Teammate's 3D Virtual Desk — SoloSpace Multi-Maker Teams">
+      </a>
+      <br>
+      <sub><a href="https://www.youtube.com/watch?v=u2EC3APio3U"><strong>Affichez votre logo produit sur le bureau 3D de chaque coéquipier</strong></a> — SoloSpace Multi-Maker Teams</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -275,6 +294,8 @@ SoloSpace est conçu pour rester ouvert toute la journée à côté d'outils de 
 ### Destinations web principales
 - **Espace de travail 3D & 2D Isométrique** : [https://solospace.net/fr](https://solospace.net/fr)
 - **Visite vidéo officielle YouTube** : [https://www.youtube.com/watch?v=vlaY17tCKOk](https://www.youtube.com/watch?v=vlaY17tCKOk)
+- **Démarrage rapide en 30 secondes** : [From Sign-In to Deep Work in 30 Seconds](https://www.youtube.com/watch?v=ir4QoLaQ5ow)
+- **Guide Multi-Maker Teams (logos de bureau)** : [Put Your Product Logo on Every Teammate's 3D Virtual Desk](https://www.youtube.com/watch?v=u2EC3APio3U)
 - **Présentation & comparatif** : [https://solospace.net/landing](https://solospace.net/landing)
 - **Répertoire des salles de focus publiques** : [https://solospace.net/spaces](https://solospace.net/spaces)
 - **Product Showcase en 27 catégories** : [https://solospace.net/products](https://solospace.net/products)
@@ -300,7 +321,7 @@ SoloSpace publie des spécifications Markdown et JSON sans état (zéro `Set-Coo
 Ce dépôt sert de hub communautaire public, de compagnon produit et de suivi des tickets pour **SoloSpace**. Les rapports de bugs, retours UX et suggestions de fonctionnalités des créateurs du monde entier sont les bienvenus :
 
 - **Rapports de bugs & idées de fonctionnalités** : [Ouvrir une Issue sur GitHub](https://github.com/solospace-net/solospace.net/issues)
-- **YouTube** : [Visite vidéo officielle](https://www.youtube.com/watch?v=vlaY17tCKOk) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
+- **YouTube** : [Visite vidéo officielle](https://www.youtube.com/watch?v=vlaY17tCKOk) · [Démarrage 30s](https://www.youtube.com/watch?v=ir4QoLaQ5ow) · [Multi-Maker Teams](https://www.youtube.com/watch?v=u2EC3APio3U) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
 - **LinkedIn** : [linkedin.com/company/solospace-net](https://www.linkedin.com/company/solospace-net/)
 - **Bluesky** : [@solospace.bsky.social](https://bsky.app/profile/solospace.bsky.social)
 - **X (Twitter)** : [@SoloSpaceNET](https://x.com/SoloSpaceNET)

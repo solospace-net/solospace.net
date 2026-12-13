@@ -70,17 +70,36 @@
 
 ---
 
-## 공식 비디오 투어
+## 공식 비디오 데모 & 워크스루
 
-클릭 한 번으로 라이브 스튜디오에 입장해 **Work Zone**의 조용한 책상을 차지하고, 3D와 2D 아이소메트릭을 오가며 가상 노트북 옆에 내 제품을 전시하는 모습을 확인해 보세요:
+몇 초 만에 라이브 스튜디오에 입장해 **Work Zone**의 조용한 책상을 차지하고, 3D와 2D 아이소메트릭을 오가며 팀원 모두의 가상 책상 위에 클릭 가능한 제품 로고를 함께 전시하는 과정을 확인해 보세요:
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk">
-    <img src="https://cdn.solospace.net/assets/2026/solospace-jack-team.jpg" alt="YouTube에서 SoloSpace Tour — 무료 3D & 2D 아이소메트릭 브라우저 코워킹 및 Desk Product Showcase 시청하기" width="100%">
+    <img src="https://i.ytimg.com/vi/vlaY17tCKOk/maxresdefault.jpg" alt="YouTube에서 SoloSpace Tour — 무료 3D & 2D 아이소메트릭 브라우저 코워킹 및 Desk Product Showcase 시청하기" width="100%">
   </a>
   <br>
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>YouTube에서 "SoloSpace Tour — Free 3D &amp; 2D Isometric Browser Coworking + Desk Product Showcase" 시청하기</strong></a>
 </p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=ir4QoLaQ5ow">
+        <img src="https://i.ytimg.com/vi/ir4QoLaQ5ow/maxresdefault.jpg" alt="From Sign-In to Deep Work in 30 Seconds — Free 3D Browser Coworking (SoloSpace)">
+      </a>
+      <br>
+      <sub><a href="https://www.youtube.com/watch?v=ir4QoLaQ5ow"><strong>로그인부터 30초 만에 딥워크 시작하기</strong></a> — 무료 3D 브라우저 코워킹 (SoloSpace)</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=u2EC3APio3U">
+        <img src="https://i.ytimg.com/vi/u2EC3APio3U/maxresdefault.jpg" alt="Put Your Product Logo on Every Teammate's 3D Virtual Desk — SoloSpace Multi-Maker Teams">
+      </a>
+      <br>
+      <sub><a href="https://www.youtube.com/watch?v=u2EC3APio3U"><strong>모든 팀원의 3D 가상 책상에 제품 로고 올리기</strong></a> — SoloSpace Multi-Maker Teams</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -275,6 +294,8 @@ SoloSpace는 무거운 로컬 개발 도구 옆에 하루 종일 띄워 두어�
 ### 주요 웹 페이지
 - **라이브 3D & 2D 아이소메트릭 워크스페이스**: [https://solospace.net/ko](https://solospace.net/ko)
 - **공식 YouTube 비디오 투어**: [https://www.youtube.com/watch?v=vlaY17tCKOk](https://www.youtube.com/watch?v=vlaY17tCKOk)
+- **30초 빠른 시작 워크스루**: [From Sign-In to Deep Work in 30 Seconds](https://www.youtube.com/watch?v=ir4QoLaQ5ow)
+- **Multi-Maker Teams 데스크 쇼케이스 가이드**: [Put Your Product Logo on Every Teammate's 3D Virtual Desk](https://www.youtube.com/watch?v=u2EC3APio3U)
 - **플랫폼 개요 및 비교**: [https://solospace.net/landing](https://solospace.net/landing)
 - **공개 집중 룸 디렉터리**: [https://solospace.net/spaces](https://solospace.net/spaces)
 - **27개 카테고리 Product Showcase**: [https://solospace.net/products](https://solospace.net/products)
@@ -300,7 +321,7 @@ SoloSpace는 LLM, 검색 크롤러 및 소프트웨어 평가 에이전트를 �
 이 저장소는 **SoloSpace**의 공개 커뮤니티 허브이자 이슈 트래커입니다. 전 세계 빌더들의 버그 제보, UX 피드백 및 기능 제안을 환영합니다:
 
 - **버그 제보 & 기능 요청**: [GitHub에 Issue 등록](https://github.com/solospace-net/solospace.net/issues)
-- **YouTube**: [공식 비디오 투어](https://www.youtube.com/watch?v=vlaY17tCKOk) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
+- **YouTube**: [공식 비디오 투어](https://www.youtube.com/watch?v=vlaY17tCKOk) · [30초 빠른 시작](https://www.youtube.com/watch?v=ir4QoLaQ5ow) · [Multi-Maker Teams](https://www.youtube.com/watch?v=u2EC3APio3U) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
 - **LinkedIn**: [linkedin.com/company/solospace-net](https://www.linkedin.com/company/solospace-net/)
 - **Bluesky**: [@solospace.bsky.social](https://bsky.app/profile/solospace.bsky.social)
 - **X (Twitter)**: [@SoloSpaceNET](https://x.com/SoloSpaceNET)

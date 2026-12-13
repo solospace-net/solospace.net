@@ -70,17 +70,36 @@
 
 ---
 
-## 官方视频导览
+## 官方视频演示与功能导览
 
-直观了解创作者如何一键进入实时工作室、在 **Work Zone** 选座、瞬时切换 3D 与 2D 等距模式，并将自己的产品徽标展示在虚拟笔记本旁：
+直观了解创作者如何在数十秒内步入实时工作室、在 **Work Zone** 选座、瞬时切换 3D 与 2D 等距模式，并将共享的可点击产品徽标摆上每一位共创队友的虚拟桌面：
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk">
-    <img src="https://cdn.solospace.net/assets/2026/solospace-jack-team.jpg" alt="在 YouTube 观看 SoloSpace Tour — 免费 3D 与 2D 等距浏览器共享办公及桌面产品展台" width="100%">
+    <img src="https://i.ytimg.com/vi/vlaY17tCKOk/maxresdefault.jpg" alt="在 YouTube 观看 SoloSpace Tour — 免费 3D 与 2D 等距浏览器共享办公及桌面产品展台" width="100%">
   </a>
   <br>
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>在 YouTube 观看《SoloSpace Tour — Free 3D &amp; 2D Isometric Browser Coworking + Desk Product Showcase》</strong></a>
 </p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=ir4QoLaQ5ow">
+        <img src="https://i.ytimg.com/vi/ir4QoLaQ5ow/maxresdefault.jpg" alt="From Sign-In to Deep Work in 30 Seconds — Free 3D Browser Coworking (SoloSpace)">
+      </a>
+      <br>
+      <sub><a href="https://www.youtube.com/watch?v=ir4QoLaQ5ow"><strong>从登录到进入深度工作只需 30 秒</strong></a> — 免费 3D 浏览器共享办公（SoloSpace）</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=u2EC3APio3U">
+        <img src="https://i.ytimg.com/vi/u2EC3APio3U/maxresdefault.jpg" alt="Put Your Product Logo on Every Teammate's 3D Virtual Desk — SoloSpace Multi-Maker Teams">
+      </a>
+      <br>
+      <sub><a href="https://www.youtube.com/watch?v=u2EC3APio3U"><strong>把你的产品徽标放上每位队友的 3D 虚拟工位</strong></a> — SoloSpace Multi-Maker Teams</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -275,6 +294,8 @@ SoloSpace 专为与重型本地开发工具全天并存而打造，同时让你�
 ### 核心网页入口
 - **实时 3D & 2D 等距工作空间**：[https://solospace.net/zh](https://solospace.net/zh)
 - **官方 YouTube 视频导览**：[https://www.youtube.com/watch?v=vlaY17tCKOk](https://www.youtube.com/watch?v=vlaY17tCKOk)
+- **30 秒快速上手演示**：[From Sign-In to Deep Work in 30 Seconds](https://www.youtube.com/watch?v=ir4QoLaQ5ow)
+- **多共创者团队桌面展台演示**：[Put Your Product Logo on Every Teammate's 3D Virtual Desk](https://www.youtube.com/watch?v=u2EC3APio3U)
 - **平台总览与对比**：[https://solospace.net/landing](https://solospace.net/landing)
 - **公开专注房间目录**：[https://solospace.net/spaces](https://solospace.net/spaces)
 - **27 分类产品展厅**：[https://solospace.net/products](https://solospace.net/products)
@@ -300,7 +321,7 @@ SoloSpace 为大语言模型、搜索爬虫与软件评估智能体提供无状�
 本仓库作为 **SoloSpace** 的公开社区枢纽、产品伴侣与问题反馈中心。欢迎全球创作者提交 Bug 报告、体验建议与功能想法：
 
 - **Bug 反馈与功能建议**：[在 GitHub 提交 Issue](https://github.com/solospace-net/solospace.net/issues)
-- **YouTube**：[官方视频导览](https://www.youtube.com/watch?v=vlaY17tCKOk) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
+- **YouTube**：[官方视频导览](https://www.youtube.com/watch?v=vlaY17tCKOk) · [30 秒上手](https://www.youtube.com/watch?v=ir4QoLaQ5ow) · [Multi-Maker Teams](https://www.youtube.com/watch?v=u2EC3APio3U) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
 - **LinkedIn**：[linkedin.com/company/solospace-net](https://www.linkedin.com/company/solospace-net/)
 - **Bluesky**：[@solospace.bsky.social](https://bsky.app/profile/solospace.bsky.social)
 - **X (Twitter)**：[@SoloSpaceNET](https://x.com/SoloSpaceNET)

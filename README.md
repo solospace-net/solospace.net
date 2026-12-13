@@ -70,17 +70,36 @@ Working alone between four walls gradually erodes daily rhythm, while camera-on 
 
 ---
 
-## Official Video Tour
+## Official Video Demos & Walkthroughs
 
-See how builders enter a live studio in one click, claim a quiet desk in the **Work Zone**, switch between 3D and 2D Isometric modes, and showcase their products right beside their virtual laptop:
+See how builders enter a live studio in seconds, claim a quiet desk in the **Work Zone**, switch between 3D and 2D Isometric modes, and display a shared clickable product logo across teammates' virtual desks:
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk">
-    <img src="https://cdn.solospace.net/assets/2026/solospace-jack-team.jpg" alt="Watch SoloSpace Tour — Free 3D and 2D Isometric Browser Coworking and Desk Product Showcase on YouTube" width="100%">
+    <img src="https://i.ytimg.com/vi/vlaY17tCKOk/maxresdefault.jpg" alt="Watch SoloSpace Tour — Free 3D and 2D Isometric Browser Coworking and Desk Product Showcase on YouTube" width="100%">
   </a>
   <br>
   <a href="https://www.youtube.com/watch?v=vlaY17tCKOk"><strong>Watch "SoloSpace Tour — Free 3D &amp; 2D Isometric Browser Coworking + Desk Product Showcase" on YouTube</strong></a>
 </p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=ir4QoLaQ5ow">
+        <img src="https://i.ytimg.com/vi/ir4QoLaQ5ow/maxresdefault.jpg" alt="From Sign-In to Deep Work in 30 Seconds — Free 3D Browser Coworking (SoloSpace)">
+      </a>
+      <br>
+      <sub><a href="https://www.youtube.com/watch?v=ir4QoLaQ5ow"><strong>From Sign-In to Deep Work in 30 Seconds</strong></a> — Free 3D Browser Coworking (SoloSpace)</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://www.youtube.com/watch?v=u2EC3APio3U">
+        <img src="https://i.ytimg.com/vi/u2EC3APio3U/maxresdefault.jpg" alt="Put Your Product Logo on Every Teammate's 3D Virtual Desk — SoloSpace Multi-Maker Teams">
+      </a>
+      <br>
+      <sub><a href="https://www.youtube.com/watch?v=u2EC3APio3U"><strong>Put Your Product Logo on Every Teammate's 3D Virtual Desk</strong></a> — SoloSpace Multi-Maker Teams</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -275,6 +294,8 @@ SoloSpace is engineered to stay open all day alongside heavy local dev tools whi
 ### Core Web Destinations
 - **Live 3D & 2D Isometric Workspace**: [https://solospace.net](https://solospace.net)
 - **Official YouTube Video Tour**: [https://www.youtube.com/watch?v=vlaY17tCKOk](https://www.youtube.com/watch?v=vlaY17tCKOk)
+- **30-Second Quick Start Walkthrough**: [From Sign-In to Deep Work in 30 Seconds](https://www.youtube.com/watch?v=ir4QoLaQ5ow)
+- **Multi-Maker Teams Desk Showcase Walkthrough**: [Put Your Product Logo on Every Teammate's 3D Virtual Desk](https://www.youtube.com/watch?v=u2EC3APio3U)
 - **Platform Overview & Comparison**: [https://solospace.net/landing](https://solospace.net/landing)
 - **Public Focus Rooms Directory**: [https://solospace.net/spaces](https://solospace.net/spaces)
 - **27-Category Product Showcase**: [https://solospace.net/products](https://solospace.net/products)
@@ -300,7 +321,7 @@ SoloSpace publishes stateless (zero `Set-Cookie`) Markdown and JSON specificatio
 This repository serves as the public community hub, product companion, and issue tracker for **SoloSpace**. Bug reports, UX feedback, and feature discussions from builders worldwide are welcome:
 
 - **Bug Reports & Feature Requests**: [Open an Issue on GitHub](https://github.com/solospace-net/solospace.net/issues)
-- **YouTube**: [Official Video Tour](https://www.youtube.com/watch?v=vlaY17tCKOk) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
+- **YouTube**: [Official Video Tour](https://www.youtube.com/watch?v=vlaY17tCKOk) · [30s Quick Start](https://www.youtube.com/watch?v=ir4QoLaQ5ow) · [Multi-Maker Teams](https://www.youtube.com/watch?v=u2EC3APio3U) · [@SoloSpace-net](https://www.youtube.com/@SoloSpace-net)
 - **LinkedIn**: [linkedin.com/company/solospace-net](https://www.linkedin.com/company/solospace-net/)
 - **Bluesky**: [@solospace.bsky.social](https://bsky.app/profile/solospace.bsky.social)
 - **X (Twitter)**: [@SoloSpaceNET](https://x.com/SoloSpaceNET)
